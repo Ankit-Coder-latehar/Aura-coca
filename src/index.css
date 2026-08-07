@@ -1,13 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #030806; /* Obsidian Dark Background */
-  --color-brandgreen: #10B981; /* Premium Mint Emerald Green */
+  --color-cream: #030806;
+  /* Obsidian Dark Background */
+  --color-brandgreen: #10B981;
+  /* Premium Mint Emerald Green */
   --color-brandgreen-dark: #059669;
-  --color-darkgreen: #072216; /* Deep Forest Green for dark mode headers/sections */
-  --color-darkbrown: #ECEFEF; /* Light Ivory/Cream text color for high contrast */
-  --color-gold: #E2C375; /* Premium Champagne Gold */
-  
+  --color-darkgreen: #072216;
+  /* Deep Forest Green for dark mode headers/sections */
+  --color-darkbrown: #ECEFEF;
+  /* Light Ivory/Cream text color for high contrast */
+  --color-gold: #E2C375;
+  /* Premium Champagne Gold */
+
   --font-serif: "Playfair Display", Georgia, serif;
   --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
 }
@@ -19,8 +24,13 @@
     font-family: var(--font-sans);
     overflow-x: hidden;
   }
-  
-  h1, h2, h3, h4, h5, h6 {
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     font-family: var(--font-serif);
     font-weight: 700;
   }
@@ -41,6 +51,7 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -48,9 +59,17 @@
 
 /* Custom GSAP Floating Animation */
 @keyframes float {
-  0% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-10px) rotate(3deg); }
-  100% { transform: translateY(0px) rotate(0deg); }
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
 }
 
 .animate-float {
@@ -74,8 +93,13 @@
 
 /* Infinite Marquee Scroll */
 @keyframes marquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .animate-marquee {
@@ -97,7 +121,8 @@
 }
 
 .glass-card:hover {
-  border-color: rgba(226, 195, 117, 0.3); /* champagne gold border on hover */
+  border-color: rgba(226, 195, 117, 0.3);
+  /* champagne gold border on hover */
   background: rgba(255, 255, 255, 0.04);
 }
 
@@ -120,10 +145,24 @@
 
 /* Mouse Scroll Down Animation */
 @keyframes scrollDown {
-  0% { transform: translate(-50%, 0) scaleY(1); opacity: 0; }
-  20% { opacity: 1; }
-  60% { transform: translate(-50%, 12px) scaleY(1.2); opacity: 0; }
-  100% { transform: translate(-50%, 12px) scaleY(1.2); opacity: 0; }
+  0% {
+    transform: translate(-50%, 0) scaleY(1);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  60% {
+    transform: translate(-50%, 12px) scaleY(1.2);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-50%, 12px) scaleY(1.2);
+    opacity: 0;
+  }
 }
 
 .animate-scroll {
@@ -143,6 +182,7 @@
 
 /* Hide main page content when mobile menu is open to prevent any visual overlap */
 @media (max-width: 1023px) {
+
   body.menu-open main,
   body.menu-open footer {
     display: none !important;
@@ -151,9 +191,17 @@
 
 /* Card Shimmer Sweep Keyframes */
 @keyframes shimmerSweep {
-  0% { transform: translateX(-150%) skewX(-25deg); }
-  40% { transform: translateX(150%) skewX(-25deg); }
-  100% { transform: translateX(150%) skewX(-25deg); }
+  0% {
+    transform: translateX(-150%) skewX(-25deg);
+  }
+
+  40% {
+    transform: translateX(150%) skewX(-25deg);
+  }
+
+  100% {
+    transform: translateX(150%) skewX(-25deg);
+  }
 }
 
 .animate-shimmer-sweep {
@@ -162,8 +210,13 @@
 
 /* Laurel spin animation */
 @keyframes slowSpin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .animate-slow-spin {
@@ -172,8 +225,13 @@
 
 /* Reverse spin for outer seal */
 @keyframes slowSpinReverse {
-  0% { transform: rotate(360deg); }
-  100% { transform: rotate(0deg); }
+  0% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
 }
 
 .animate-slow-spin-reverse {
@@ -182,8 +240,15 @@
 
 /* Shine pulse gold */
 @keyframes shineGold {
-  0%, 100% { box-shadow: 0 0 15px rgba(226, 195, 117, 0.2); }
-  50% { box-shadow: 0 0 35px rgba(226, 195, 117, 0.6); }
+
+  0%,
+  100% {
+    box-shadow: 0 0 15px rgba(226, 195, 117, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 0 35px rgba(226, 195, 117, 0.6);
+  }
 }
 
 .animate-shine-gold {
@@ -216,5 +281,3 @@
 .award-card-container:hover::before {
   background: linear-gradient(135deg, var(--color-brandgreen) 0%, var(--color-gold) 50%, var(--color-brandgreen) 100%);
 }
-
-

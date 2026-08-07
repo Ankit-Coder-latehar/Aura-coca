@@ -63,10 +63,10 @@ export default function TestimonialSlider() {
     <div className="max-w-4xl mx-auto px-4 py-8 relative">
       <div
         ref={cardRef}
-        className="bg-white border border-[#0F3D26]/5 rounded-3xl p-8 md:p-12 shadow-xl relative"
+        className="bg-white border border-slate-200/80 rounded-3xl p-8 md:p-12 shadow-xl relative"
       >
         {/* Quote mark decoration */}
-        <span className="absolute top-6 left-6 text-brandgreen/10 font-serif text-8xl leading-none select-none">
+        <span className="absolute top-6 left-6 text-emerald-500/10 font-serif text-8xl leading-none select-none">
           “
         </span>
 
@@ -74,18 +74,18 @@ export default function TestimonialSlider() {
           {/* Star Ratings */}
           <div className="flex space-x-1 mb-6">
             {[...Array(testimonials[currentIndex].rating)].map((_, i) => (
-              <Star key={i} className="w-5 h-5 fill-gold text-gold" />
+              <Star key={i} className="w-5 h-5 fill-amber-500 text-amber-500" />
             ))}
           </div>
 
-          <p className="font-serif text-lg md:text-2xl text-darkbrown italic leading-relaxed mb-8 max-w-2xl">
+          <p className="font-serif text-lg md:text-2xl text-slate-800 italic leading-relaxed mb-8 max-w-2xl font-medium">
             "{testimonials[currentIndex].quote}"
           </p>
 
-          <h4 className="font-sans font-bold text-lg text-darkbrown">
+          <h4 className="font-sans font-bold text-lg text-slate-900">
             {testimonials[currentIndex].name}
           </h4>
-          <p className="text-sm text-brandgreen font-medium">
+          <p className="text-sm text-emerald-700 font-semibold">
             {testimonials[currentIndex].role}
           </p>
         </div>
@@ -95,13 +95,13 @@ export default function TestimonialSlider() {
       <div className="flex justify-center space-x-4 mt-8">
         <button
           onClick={handlePrev}
-          className="bg-white hover:bg-brandgreen hover:text-white border border-[#0F3D26]/10 p-3 rounded-full text-darkbrown transition-all duration-300 shadow-md cursor-pointer"
+          className="bg-white hover:bg-emerald-600 hover:text-white border border-slate-200 p-3 rounded-full text-slate-800 transition-all duration-300 shadow-md cursor-pointer"
         >
           <ChevronLeft className="w-6 h-6" />
         </button>
         <button
           onClick={handleNext}
-          className="bg-white hover:bg-brandgreen hover:text-white border border-[#0F3D26]/10 p-3 rounded-full text-darkbrown transition-all duration-300 shadow-md cursor-pointer"
+          className="bg-white hover:bg-emerald-600 hover:text-white border border-slate-200 p-3 rounded-full text-slate-800 transition-all duration-300 shadow-md cursor-pointer"
         >
           <ChevronRight className="w-6 h-6" />
         </button>

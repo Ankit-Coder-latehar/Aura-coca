@@ -69,10 +69,9 @@ export default function Navbar() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 w-full px-4 md:px-8 py-3 transition-all duration-300">
-      <div 
-        className={`max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 rounded-full border border-white/10 bg-[#030806]/85 backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.4)] ${
-          scrolled ? "py-2.5 px-6 md:px-8 mt-1 border-white/15 bg-[#030806]/95" : "py-3.5 px-8 md:px-10 mt-3"
-        }`}
+      <div
+        className={`max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 rounded-full border border-white/10 bg-[#030806]/85 backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.4)] ${scrolled ? "py-2.5 px-6 md:px-8 mt-1 border-white/15 bg-[#030806]/95" : "py-3.5 px-8 md:px-10 mt-3"
+          }`}
       >
         {/* Desktop Left Links */}
         <div className="hidden lg:flex items-center space-x-8 w-1/3 justify-end pr-8">
@@ -84,10 +83,10 @@ export default function Navbar() {
         {/* Center Logo */}
         <div className="flex items-center justify-between lg:justify-center w-full lg:w-1/3">
           <Link to="/" className="flex items-center space-x-3 group">
-            <img 
-              src="/Screenshot 2026-07-07 154733.png" 
-              alt="logo" 
-              className="w-10 h-10 md:w-11 md:h-11 object-contain rounded-full border border-white/10 group-hover:border-gold/30 transition-colors duration-300" 
+            <img
+              src="/Screenshot 2026-07-07 154733.png"
+              alt="logo"
+              className="w-10 h-10 md:w-11 md:h-11 object-contain rounded-full border border-white/10 group-hover:border-gold/30 transition-colors duration-300"
             />
             <span className="font-serif text-2xl md:text-3xl font-bold tracking-tight text-[#ECEFEF]">
               Aura <span className="bg-gradient-to-r from-brandgreen via-gold to-brandgreen bg-clip-text text-transparent group-hover:brightness-110 transition-all duration-300">coco</span>
@@ -167,9 +166,8 @@ export default function Navbar() {
                   key={item}
                   ref={(el) => (linksRef.current[index] = el)}
                   to={path}
-                  className={`py-3 border-b border-white/5 transition-all duration-300 flex items-center justify-between ${
-                    isActive ? "text-gold font-bold pl-2 border-gold/20" : "text-[#ECEFEF] hover:text-gold hover:pl-2"
-                  }`}
+                  className={`py-3 border-b border-white/5 transition-all duration-300 flex items-center justify-between ${isActive ? "text-gold font-bold pl-2 border-gold/20" : "text-[#ECEFEF] hover:text-gold hover:pl-2"
+                    }`}
                 >
                   <span>{item}</span>
                   <span className={`text-xs transition-transform duration-300 ${isActive ? "opacity-100 translate-x-0 text-gold" : "opacity-0 -translate-x-2"}`}>➔</span>

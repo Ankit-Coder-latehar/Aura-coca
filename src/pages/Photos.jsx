@@ -306,21 +306,21 @@ export default function Photos() {
   const selectedAddonObj = addons.find(a => a.id === customAddon);
 
   return (
-    <div className="relative min-h-screen bg-cream text-darkbrown pt-32 pb-24 px-6 md:px-12 overflow-hidden">
+    <div className="relative min-h-screen bg-[#FAFAF9] text-slate-900 pt-32 pb-24 px-6 md:px-12 overflow-hidden">
       <FloatingLeaves />
 
       {/* Ambient background glows */}
-      <div className="glow-blob w-[450px] h-[450px] bg-brandgreen/10 top-10 left-[-10%]"></div>
-      <div className="glow-blob w-[550px] h-[550px] bg-gold/5 bottom-20 right-[-10%]"></div>
-      <div className="glow-blob w-[300px] h-[300px] bg-brandgreen/5 top-[40%] right-[20%]"></div>
+      <div className="glow-blob w-[450px] h-[450px] bg-emerald-500/10 top-10 left-[-10%]"></div>
+      <div className="glow-blob w-[550px] h-[550px] bg-amber-500/10 bottom-20 right-[-10%]"></div>
+      <div className="glow-blob w-[300px] h-[300px] bg-emerald-500/5 top-[40%] right-[20%]"></div>
 
       {/* Custom follower cursor */}
       <div
         ref={customCursorRef}
-        className={`fixed pointer-events-none z-50 -translate-x-1/2 -translate-y-1/2 rounded-full border border-gold/40 flex items-center justify-center transition-all duration-300 ${
+        className={`fixed pointer-events-none z-50 -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-500/60 flex items-center justify-center transition-all duration-300 ${
           isHoveringGallery ? "opacity-100 scale-100" : "opacity-0 scale-0"
         } ${
-          cursorHovered ? "w-24 h-24 bg-gold text-[#030806]" : "w-12 h-12 bg-white/5 backdrop-blur-[3px] text-transparent"
+          cursorHovered ? "w-24 h-24 bg-amber-500 text-slate-950 font-bold shadow-lg" : "w-12 h-12 bg-white/70 backdrop-blur-[3px] text-transparent"
         }`}
         style={{ left: 0, top: 0 }}
       >
@@ -331,22 +331,22 @@ export default function Photos() {
         
         {/* Header Block */}
         <div className="text-center max-w-4xl mx-auto mb-16">
-          <span className="animate-header-tag opacity-0 bg-brandgreen/10 text-gold px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase inline-block border border-gold/20 mb-6">
+          <span className="animate-header-tag opacity-0 bg-emerald-50 text-emerald-800 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase inline-block border border-emerald-200 mb-6 shadow-sm">
             Aura Visual Showcase
           </span>
-          <h1 className="animate-header-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-darkbrown mb-8 leading-[1.1] tracking-tight">
-            Curated Event Highlights & <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold via-[#F6E3B4] to-gold">Setups</span>
+          <h1 className="animate-header-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-slate-900 mb-8 leading-[1.1] tracking-tight">
+            Curated Event Highlights & <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-600 to-emerald-600">Setups</span>
           </h1>
-          <p className="animate-header-desc opacity-0 text-lg md:text-xl text-darkbrown/70 leading-relaxed max-w-2xl mx-auto mb-12">
+          <p className="animate-header-desc opacity-0 text-lg md:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto mb-12 font-medium">
             Witness how custom-branded coconuts, exotic Tiki-bars, and organic sourcing combine to elevate hydration in Bangalore's premier celebrations.
           </p>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto py-8 px-4 rounded-[2rem] border border-white/5 bg-white/[0.01] backdrop-blur-md">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto py-8 px-4 rounded-[2rem] border border-slate-200 bg-white shadow-md">
             {stats.map((stat, idx) => (
-              <div key={idx} className="animate-stat-item opacity-0 text-center border-r border-white/5 last:border-0">
-                <p className="font-serif text-3xl md:text-4xl font-extrabold text-gold mb-1">{stat.number}</p>
-                <p className="text-[11px] uppercase tracking-widest text-darkbrown/50 font-semibold">{stat.label}</p>
+              <div key={idx} className="animate-stat-item opacity-0 text-center border-r border-slate-200 last:border-0">
+                <p className="font-serif text-3xl md:text-4xl font-extrabold text-amber-600 mb-1">{stat.number}</p>
+                <p className="text-[11px] uppercase tracking-widest text-slate-500 font-bold">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -358,10 +358,10 @@ export default function Photos() {
             <button
               key={cat}
               onClick={() => handleFilterChange(cat)}
-              className={`animate-filter-btn opacity-0 px-6 py-2.5 rounded-full text-sm font-semibold tracking-wider transition-all duration-500 cursor-pointer relative overflow-hidden ${
+              className={`animate-filter-btn opacity-0 px-6 py-2.5 rounded-full text-sm font-bold tracking-wider transition-all duration-500 cursor-pointer relative overflow-hidden ${
                 activeFilter === cat
-                  ? "bg-gradient-to-r from-brandgreen to-[#10B981] text-cream shadow-lg shadow-brandgreen/20"
-                  : "bg-white/[0.02] border border-white/10 hover:border-gold/30 hover:bg-white/[0.04] text-darkbrown/80"
+                  ? "bg-gradient-to-r from-emerald-600 to-emerald-700 text-white shadow-lg shadow-emerald-600/20"
+                  : "bg-white border border-slate-200 hover:border-emerald-600 hover:bg-slate-50 text-slate-700"
               }`}
             >
               {cat}
@@ -391,10 +391,10 @@ export default function Photos() {
                 onClick={() => setActiveImageIdx(parentIdx)}
                 onMouseEnter={() => setCursorHovered(true)}
                 onMouseLeave={() => setCursorHovered(false)}
-                className="gallery-item group break-inside-avoid relative overflow-hidden rounded-[2rem] border border-white/5 bg-[#050D0A]/30 hover:border-gold/35 transition-all duration-500 cursor-pointer p-3"
+                className="gallery-item group break-inside-avoid relative overflow-hidden rounded-[2rem] border border-slate-200 bg-white hover:border-emerald-500 shadow-md hover:shadow-xl transition-all duration-500 cursor-pointer p-3"
               >
                 {/* Image Wrapper */}
-                <div className="relative overflow-hidden rounded-[1.5rem] w-full bg-cream">
+                <div className="relative overflow-hidden rounded-[1.5rem] w-full bg-slate-100">
                   <img
                     src={img.url}
                     alt={img.title}
@@ -402,32 +402,32 @@ export default function Photos() {
                     loading="lazy"
                   />
                   {/* Subtle Top Left Tag */}
-                  <div className="absolute top-4 left-4 z-20 bg-[#030806]/60 backdrop-blur-md border border-white/10 rounded-full px-3 py-1 flex items-center gap-1.5">
-                    <Sparkles className="w-3 h-3 text-gold" />
-                    <span className="text-[10px] tracking-widest text-gold uppercase font-bold">{img.category}</span>
+                  <div className="absolute top-4 left-4 z-20 bg-white/90 backdrop-blur-md border border-slate-200 rounded-full px-3 py-1 flex items-center gap-1.5 shadow-sm">
+                    <Sparkles className="w-3 h-3 text-amber-600" />
+                    <span className="text-[10px] tracking-widest text-slate-900 uppercase font-extrabold">{img.category}</span>
                   </div>
                 </div>
 
                 {/* Card Info Overlay always partially visible, fully revealed on hover */}
                 <div className="mt-4 px-3 pb-2 flex flex-col">
                   <div className="flex justify-between items-start gap-4 mb-2">
-                    <h3 className="font-serif text-xl font-bold text-darkbrown group-hover:text-gold transition-colors duration-300">
+                    <h3 className="font-serif text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors duration-300">
                       {img.title}
                     </h3>
-                    <ZoomIn className="w-4 h-4 text-darkbrown/40 group-hover:text-gold group-hover:scale-110 transition-all duration-300 mt-1 flex-shrink-0" />
+                    <ZoomIn className="w-4 h-4 text-slate-400 group-hover:text-amber-600 group-hover:scale-110 transition-all duration-300 mt-1 flex-shrink-0" />
                   </div>
                   
-                  <p className="text-sm text-darkbrown/60 leading-relaxed mb-3 line-clamp-2 group-hover:line-clamp-none transition-all duration-500">
+                  <p className="text-sm text-slate-600 leading-relaxed mb-3 line-clamp-2 group-hover:line-clamp-none transition-all duration-500 font-normal">
                     {img.description}
                   </p>
 
-                  <div className="flex flex-wrap gap-y-2 gap-x-4 pt-3 border-t border-white/5 text-[11px] text-darkbrown/40 font-semibold uppercase tracking-wider">
+                  <div className="flex flex-wrap gap-y-2 gap-x-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500 font-semibold uppercase tracking-wider">
                     <span className="flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-brandgreen" /> {img.location}
+                      <MapPin className="w-3.5 h-3.5 text-emerald-600" /> {img.location}
                     </span>
                     <span>•</span>
                     <span className="flex items-center gap-1">
-                      <Calendar className="w-3.5 h-3.5 text-gold" /> {img.date}
+                      <Calendar className="w-3.5 h-3.5 text-amber-600" /> {img.date}
                     </span>
                   </div>
                 </div>
@@ -439,11 +439,11 @@ export default function Photos() {
         {/* Section Divider */}
         <div className="relative my-32">
           <div className="absolute inset-0 flex items-center" aria-hidden="true">
-            <div className="w-full border-t border-white/5"></div>
+            <div className="w-full border-t border-slate-200"></div>
           </div>
           <div className="relative flex justify-center">
-            <span className="bg-cream px-6 text-gold">
-              <Award className="w-8 h-8 opacity-40 animate-pulse" />
+            <span className="bg-[#FAFAF9] px-6 text-amber-600">
+              <Award className="w-8 h-8 opacity-60 animate-pulse" />
             </span>
           </div>
         </div>

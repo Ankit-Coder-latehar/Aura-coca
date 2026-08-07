@@ -66,7 +66,7 @@ export default function FloatingLeaves() {
       {/* Top Left Leaf */}
       <div
         ref={(el) => (leavesRef.current[0] = el)}
-        className="absolute top-20 left-[5%] text-brandgreen/8 w-24 h-24 md:w-36 md:h-36"
+        className="absolute top-20 left-[5%] text-emerald-600/12 w-24 h-24 md:w-36 md:h-36"
       >
         <LeafIcon className="transform -rotate-45" />
       </div>
@@ -74,7 +74,7 @@ export default function FloatingLeaves() {
       {/* Top Right Leaf */}
       <div
         ref={(el) => (leavesRef.current[1] = el)}
-        className="absolute top-40 right-[8%] text-brandgreen/8 w-28 h-28 md:w-44 md:h-44"
+        className="absolute top-40 right-[8%] text-emerald-600/12 w-28 h-28 md:w-44 md:h-44"
       >
         <LeafIcon className="transform rotate-90" />
       </div>
@@ -82,7 +82,7 @@ export default function FloatingLeaves() {
       {/* Mid Left Leaf */}
       <div
         ref={(el) => (leavesRef.current[2] = el)}
-        className="absolute top-[45%] left-[2%] text-[#0F3D26]/5 w-20 h-20 md:w-32 md:h-32"
+        className="absolute top-[45%] left-[2%] text-emerald-800/10 w-20 h-20 md:w-32 md:h-32"
       >
         <LeafIcon className="transform rotate-12" />
       </div>
@@ -90,7 +90,7 @@ export default function FloatingLeaves() {
       {/* Mid Right Leaf */}
       <div
         ref={(el) => (leavesRef.current[3] = el)}
-        className="absolute top-[65%] right-[5%] text-[#0F3D26]/5 w-24 h-24 md:w-40 md:h-40"
+        className="absolute top-[65%] right-[5%] text-emerald-800/10 w-24 h-24 md:w-40 md:h-40"
       >
         <LeafIcon className="transform -rotate-90" />
       </div>
@@ -98,7 +98,7 @@ export default function FloatingLeaves() {
       {/* Bottom Left Leaf */}
       <div
         ref={(el) => (leavesRef.current[4] = el)}
-        className="absolute bottom-40 left-[8%] text-brandgreen/8 w-28 h-28 md:w-40 md:h-40"
+        className="absolute bottom-40 left-[8%] text-emerald-600/12 w-28 h-28 md:w-40 md:h-40"
       >
         <LeafIcon className="transform rotate-45" />
       </div>

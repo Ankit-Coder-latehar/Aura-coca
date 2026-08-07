@@ -100,25 +100,25 @@ export default function About() {
   }, [activeYear]);
 
   return (
-    <div className="relative min-h-screen bg-cream text-darkbrown pt-32 pb-24 px-6 md:px-12 overflow-hidden">
+    <div className="relative min-h-screen bg-[#FAFAF9] text-slate-900 pt-32 pb-24 px-6 md:px-12 overflow-hidden">
       <FloatingLeaves />
 
       {/* Ambient background glows */}
-      <div className="glow-blob w-[450px] h-[450px] bg-brandgreen/10 top-10 left-[-10%]"></div>
-      <div className="glow-blob w-[500px] h-[500px] bg-gold/5 bottom-20 right-[-10%]"></div>
-      <div className="glow-blob w-[300px] h-[300px] bg-brandgreen/5 top-[45%] right-[25%]"></div>
+      <div className="glow-blob w-[450px] h-[450px] bg-emerald-500/10 top-10 left-[-10%]"></div>
+      <div className="glow-blob w-[500px] h-[500px] bg-amber-500/10 bottom-20 right-[-10%]"></div>
+      <div className="glow-blob w-[300px] h-[300px] bg-emerald-500/5 top-[45%] right-[25%]"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         
         {/* Header Block */}
         <div className="text-center max-w-4xl mx-auto mb-20">
-          <span className="animate-tag opacity-0 bg-brandgreen/10 text-gold px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase inline-block border border-gold/20 mb-6">
+          <span className="animate-tag opacity-0 bg-emerald-50 text-emerald-800 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase inline-block border border-emerald-200 mb-6 shadow-sm">
             Our Ethos & Origin
           </span>
-          <h1 className="animate-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-darkbrown mb-8 leading-[1.1] tracking-tight">
-            Crafting Luxury Hydration for <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold via-[#F6E3B4] to-gold">Elite Events</span>
+          <h1 className="animate-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-slate-900 mb-8 leading-[1.1] tracking-tight">
+            Crafting Luxury Hydration for <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-600 to-emerald-600">Elite Events</span>
           </h1>
-          <p className="animate-desc opacity-0 text-lg md:text-xl text-darkbrown/70 leading-relaxed max-w-2xl mx-auto">
+          <p className="animate-desc opacity-0 text-lg md:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto font-medium">
             How a humble tropical staple was elevated into a bespoke branding experience for India's high-society celebrations.
           </p>
         </div>
@@ -127,47 +127,47 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center mb-32">
           {/* Narrative text column */}
           <div className="lg:col-span-7 flex flex-col space-y-6 animate-intro-text opacity-0">
-            <span className="text-xs font-bold text-brandgreen uppercase tracking-widest flex items-center gap-1.5">
-              <Star className="w-4 h-4 text-gold fill-gold" /> Re-imagining Welcome Drinks
+            <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest flex items-center gap-1.5">
+              <Star className="w-4 h-4 text-amber-500 fill-amber-500" /> Re-imagining Welcome Drinks
             </span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold text-darkbrown leading-tight">
+            <h2 className="font-serif text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
               A Vision of Pure, Sustainable Hospitality
             </h2>
-            <p className="text-darkbrown/85 leading-relaxed text-base md:text-lg">
+            <p className="text-slate-700 leading-relaxed text-base md:text-lg font-medium">
               Founded in Bangalore, Aura-coca emerged to replace high-sugar processed mocktails and generic plastic water bottles with natural luxury. We recognized that the welcome drink sets the tone for weddings and receptions, yet was often treated as an afterthought.
             </p>
-            <p className="text-darkbrown/75 leading-relaxed text-sm md:text-base">
+            <p className="text-slate-600 leading-relaxed text-sm md:text-base font-normal">
               By precision-engraving couple monograms, corporate branding logos, and custom hashtags directly onto hand-trimmed organic coconuts, we create an immediate visual 'wow' factor. It is refreshing, personalized, and leaves a lasting impression on your guests.
             </p>
 
             {/* List checklist */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-white/5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-slate-200">
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-brandgreen mt-0.5 flex-shrink-0" />
+                <CheckCircle className="w-5 h-5 text-emerald-600 mt-0.5 flex-shrink-0" />
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-darkbrown">Direct Sourcing</h4>
-                  <p className="text-xs text-darkbrown/60 leading-normal mt-0.5">Harvested directly from certified organic palm estates in Maddur.</p>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-slate-900">Direct Sourcing</h4>
+                  <p className="text-xs text-slate-600 leading-normal mt-0.5">Harvested directly from certified organic palm estates in Maddur.</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-brandgreen mt-0.5 flex-shrink-0" />
+                <CheckCircle className="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" />
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-darkbrown">Safe Laser Etching</h4>
-                  <p className="text-xs text-darkbrown/60 leading-normal mt-0.5">High-precision laser engraving. Dyes-free, ink-free, chemical-free.</p>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-slate-900">Zero Chemicals</h4>
+                  <p className="text-xs text-slate-600 leading-normal mt-0.5">Pure physical thermal engraving—no paints or synthetic dyes.</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-brandgreen mt-0.5 flex-shrink-0" />
+                <CheckCircle className="w-5 h-5 text-emerald-600 mt-0.5 flex-shrink-0" />
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-darkbrown">100% Eco-Friendly</h4>
-                  <p className="text-xs text-darkbrown/60 leading-normal mt-0.5">Served with bamboo/paper straws. Shells gathered in zero-waste bags.</p>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-slate-900">100% Eco-Friendly</h4>
+                  <p className="text-xs text-slate-600 leading-normal mt-0.5">Served with bamboo/paper straws. Shells gathered in zero-waste bags.</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-brandgreen mt-0.5 flex-shrink-0" />
+                <CheckCircle className="w-5 h-5 text-emerald-600 mt-0.5 flex-shrink-0" />
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-darkbrown">Hospitality Integrity</h4>
-                  <p className="text-xs text-darkbrown/60 leading-normal mt-0.5">Host staff wearing clean service uniforms, gloves, and masks.</p>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-slate-900">Hospitality Integrity</h4>
+                  <p className="text-xs text-slate-600 leading-normal mt-0.5">Host staff wearing clean service uniforms, gloves, and masks.</p>
                 </div>
               </div>
             </div>

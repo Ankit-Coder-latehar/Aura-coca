@@ -65,7 +65,7 @@ export default function Partners() {
       location: "Palace Road, Bangalore",
       summary: "Brand logo embossing and high-speed serving during corporate leadership summits.",
       story: "Serving tech giants and leadership retreats at Shangri-La, Aura-coca laser-etches complex company logos with vector-level detail. Coconuts serve as refreshing, healthy brain food welcoming executive members.",
-      setup: "Sleek Black Corporate Bar",
+      setup: "Sleek Teakwood Corporate Bar",
       metricScore: "97% Client Score",
       volume: "4,200+ Corporate Drinks",
       highlight: "Fast-pass queue layout serving 200 delegates per 15 minutes.",
@@ -112,8 +112,8 @@ export default function Partners() {
       { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }
     );
     tl.fromTo(".animate-header-title",
-      { opacity: 0, y: 30, letterSpacing: "-0.03em" },
-      { opacity: 1, y: 0, letterSpacing: "normal", duration: 0.8, ease: "power4.out" },
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.8, ease: "power4.out" },
       "-=0.4"
     );
     tl.fromTo(".animate-header-desc",
@@ -163,24 +163,17 @@ export default function Partners() {
 
     if (Object.keys(tempErrors).length > 0) {
       setErrors(tempErrors);
-      // Shake animation for form container
-      gsap.fromTo(".form-container", 
-        { x: -10 },
-        { x: 0, duration: 0.4, ease: "rough({template: none, strength: 2, points: 5, taper: none, randomize: true, clamp: false})" }
-      );
       return;
     }
 
-    // Success Actions
     setIsSubmitted(true);
     confetti({
-      particleCount: 150,
+      particleCount: 120,
       spread: 70,
       origin: { y: 0.6 },
-      colors: ["#10B981", "#E2C375", "#ECEFEF", "#072216"]
+      colors: ["#059669", "#D97706", "#10B981"]
     });
 
-    // Reset Form after a delay
     setTimeout(() => {
       setFormData({
         companyName: "",
@@ -196,26 +189,26 @@ export default function Partners() {
   };
 
   return (
-    <div className="relative min-h-screen bg-cream text-darkbrown pt-32 pb-24 px-6 md:px-12 overflow-hidden">
+    <div ref={pageRef} className="relative min-h-screen bg-[#FAFAF9] text-slate-900 pt-32 pb-24 px-6 md:px-12 overflow-hidden">
       <FloatingLeaves />
 
       {/* Ambient background glows */}
-      <div className="glow-blob w-[450px] h-[450px] bg-brandgreen/10 top-10 left-[-10%]"></div>
-      <div className="glow-blob w-[500px] h-[500px] bg-gold/5 bottom-20 right-[-10%]"></div>
-      <div className="glow-blob w-[300px] h-[300px] bg-[#10B981]/5 top-[50%] left-[20%]"></div>
+      <div className="glow-blob w-[450px] h-[450px] bg-emerald-500/10 top-10 left-[-10%]"></div>
+      <div className="glow-blob w-[500px] h-[500px] bg-amber-500/10 bottom-20 right-[-10%]"></div>
+      <div className="glow-blob w-[300px] h-[300px] bg-emerald-500/5 top-[50%] left-[20%]"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         
         {/* Header Block */}
         <div className="text-center max-w-4xl mx-auto mb-20">
-          <span className="animate-header-tag opacity-0 bg-brandgreen/10 text-gold px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase inline-block border border-gold/20 mb-6">
-            B2B Collaborations
+          <span className="animate-header-tag opacity-0 bg-emerald-50 text-emerald-800 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase inline-block border border-emerald-200 mb-6 shadow-sm">
+            B2B & Event Planner Portal
           </span>
-          <h1 className="animate-header-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-darkbrown mb-8 leading-[1.1] tracking-tight">
-            Elite Hospitality & <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold via-[#F6E3B4] to-gold">Planners</span>
+          <h1 className="animate-header-title opacity-0 font-serif text-5xl md:text-7xl font-bold text-slate-900 mb-8 leading-[1.1] tracking-tight">
+            Collaborating with Bangalore's <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-600 to-emerald-600">Premier Venues</span>
           </h1>
-          <p className="animate-header-desc opacity-0 text-lg md:text-xl text-darkbrown/70 leading-relaxed max-w-2xl mx-auto mb-16">
-            We collaborate with Bangalore's leading wedding planners, boutique agencies, and 5-star venue directors to curate signature refreshments.
+          <p className="animate-header-desc opacity-0 text-lg md:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto mb-16 font-medium">
+            We collaborate with Bangalore's leading wedding planners, boutique agencies, and 5-star venue directors to curate signature welcome drink installations.
           </p>
 
           {/* Metrics bar */}
@@ -223,10 +216,10 @@ export default function Partners() {
             {metrics.map((m, idx) => (
               <div 
                 key={idx} 
-                className="animate-metric-card opacity-0 bg-white/[0.01] border border-white/5 rounded-2xl py-6 px-4 text-center backdrop-blur-md"
+                className="animate-metric-card opacity-0 bg-white border border-slate-200 rounded-2xl py-6 px-4 text-center shadow-md"
               >
-                <h3 className="font-serif text-3xl md:text-4xl font-extrabold text-gold mb-1.5">{m.value}</h3>
-                <p className="text-[10px] uppercase tracking-widest text-darkbrown/50 font-semibold">{m.label}</p>
+                <h3 className="font-serif text-3xl md:text-4xl font-extrabold text-amber-600 mb-1.5">{m.value}</h3>
+                <p className="text-[11px] uppercase tracking-widest text-slate-500 font-bold">{m.label}</p>
               </div>
             ))}
           </div>
@@ -236,11 +229,11 @@ export default function Partners() {
         <div className="mb-32">
           <div className="flex items-center justify-between mb-10">
             <div>
-              <span className="text-xs uppercase tracking-widest text-gold font-bold">Featured Networks</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mt-2">Preferred Partners</h2>
+              <span className="text-xs uppercase tracking-widest text-amber-600 font-bold">Featured Networks</span>
+              <h2 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mt-2">Preferred Partners</h2>
             </div>
-            <p className="text-sm text-darkbrown/50 hidden md:block max-w-xs text-right">
-              Click on any venue or planner partner card to explore a collaborative case study.
+            <p className="text-sm text-slate-500 hidden md:block max-w-xs text-right font-medium">
+              Click on any venue or planner card to explore a collaborative case study.
             </p>
           </div>
 
@@ -250,26 +243,27 @@ export default function Partners() {
               <div
                 key={idx}
                 onClick={() => setActivePartnerIdx(idx)}
-                className="animate-partner-card opacity-0 award-card-container cursor-pointer group"
+                className="animate-partner-card opacity-0 cursor-pointer group"
               >
-                <div className="glass-card rounded-[1.4rem] p-8 flex flex-col justify-between min-h-[220px]">
+                <div className="glass-card bg-white border border-slate-200/80 hover:border-emerald-500 rounded-[1.8rem] p-8 flex flex-col justify-between min-h-[240px] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5">
                   <div>
                     <div className="flex items-center justify-between mb-6">
-                      <span className="bg-brandgreen/10 border border-brandgreen/20 text-brandgreen rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">
+                      <span className="bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-full px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider shadow-sm">
                         {partner.type}
                       </span>
-                      <Building className="w-4 h-4 text-darkbrown/30 group-hover:text-gold transition-colors duration-300" />
+                      <Building className="w-4 h-4 text-slate-400 group-hover:text-amber-600 transition-colors duration-300" />
                     </div>
                     
-                    <h3 className="font-serif text-2xl font-bold text-darkbrown mb-3 group-hover:text-gold transition-colors duration-300">
+                    <h3 className="font-serif text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">
                       {partner.name}
                     </h3>
-                    <p className="text-sm text-darkbrown/60 leading-relaxed mb-6 line-clamp-2">
+                    <p className="text-xs text-slate-500 font-semibold mb-3">{partner.location}</p>
+                    <p className="text-sm text-slate-600 leading-relaxed mb-6 line-clamp-2 font-normal">
                       {partner.summary}
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-1.5 text-xs text-gold font-bold uppercase tracking-wider pt-4 border-t border-white/5">
+                  <div className="flex items-center gap-1.5 text-xs text-amber-600 font-bold uppercase tracking-wider pt-4 border-t border-slate-100">
                     <span>Explore Case Study</span>
                     <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform duration-300" />
                   </div>
@@ -280,19 +274,19 @@ export default function Partners() {
         </div>
 
         {/* Dynamic Partner Benefits Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-32 bg-[#050D0A]/30 border border-white/5 rounded-[3rem] p-8 md:p-16 relative backdrop-blur-md">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-32 bg-white border border-slate-200/80 rounded-[3rem] p-8 md:p-16 shadow-xl relative">
           
           {/* Benefits Info Selector */}
           <div className="lg:col-span-5">
-            <span className="bg-gold/10 text-gold px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase inline-block border border-gold/20 mb-6">
+            <span className="bg-amber-100 text-amber-800 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase inline-block border border-amber-200 mb-6 shadow-sm">
               Partner Perks
             </span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold text-darkbrown mb-6 leading-tight">
+            <h2 className="font-serif text-3xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">
               Why Organizers <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold to-[#F6E3B4]">Trust Aura Coco</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-600 to-emerald-600">Trust Aura Coco</span>
             </h2>
-            <p className="text-darkbrown/60 leading-relaxed mb-10">
-              We provide streamlined operations, creative templates, and special commissions to planners who regularly integrate Aura Coco welcome stands.
+            <p className="text-slate-600 leading-relaxed mb-10 font-medium">
+              We provide streamlined operations, creative templates, and special margins to planners who regularly integrate Aura Coco welcome stands.
             </p>
 
             <div className="flex flex-col gap-3">
@@ -300,379 +294,283 @@ export default function Partners() {
                 onClick={() => setActiveTab("benefits")}
                 className={`w-full text-left px-6 py-4 rounded-2xl flex items-center justify-between cursor-pointer transition-all duration-300 ${
                   activeTab === "benefits"
-                    ? "bg-gold text-cream font-bold"
-                    : "bg-white/5 border border-white/10 hover:border-gold/30 text-darkbrown/70"
+                    ? "bg-emerald-600 text-white font-bold shadow-md shadow-emerald-600/20"
+                    : "bg-slate-50 border border-slate-200 hover:border-emerald-500 text-slate-700"
                 }`}
               >
-                <span className="text-xs uppercase tracking-wider font-semibold">Priority Booking & Commission</span>
-                <CheckCircle className={`w-4 h-4 ${activeTab === "benefits" ? "text-cream" : "text-brandgreen"}`} />
+                <span className="text-xs uppercase tracking-wider font-bold">Priority Booking & Margin Tier</span>
+                <CheckCircle className={`w-4 h-4 ${activeTab === "benefits" ? "text-white" : "text-emerald-600"}`} />
               </button>
 
               <button
                 onClick={() => setActiveTab("styling")}
                 className={`w-full text-left px-6 py-4 rounded-2xl flex items-center justify-between cursor-pointer transition-all duration-300 ${
                   activeTab === "styling"
-                    ? "bg-gold text-cream font-bold"
-                    : "bg-white/5 border border-white/10 hover:border-gold/30 text-darkbrown/70"
+                    ? "bg-emerald-600 text-white font-bold shadow-md shadow-emerald-600/20"
+                    : "bg-slate-50 border border-slate-200 hover:border-emerald-500 text-slate-700"
                 }`}
               >
-                <span className="text-xs uppercase tracking-wider font-semibold">Bespoke Styling Alignments</span>
-                <CheckCircle className={`w-4 h-4 ${activeTab === "styling" ? "text-cream" : "text-brandgreen"}`} />
+                <span className="text-xs uppercase tracking-wider font-bold">Bespoke Styling Alignments</span>
+                <CheckCircle className={`w-4 h-4 ${activeTab === "styling" ? "text-white" : "text-emerald-600"}`} />
               </button>
 
               <button
                 onClick={() => setActiveTab("logistics")}
                 className={`w-full text-left px-6 py-4 rounded-2xl flex items-center justify-between cursor-pointer transition-all duration-300 ${
                   activeTab === "logistics"
-                    ? "bg-gold text-cream font-bold"
-                    : "bg-white/5 border border-white/10 hover:border-gold/30 text-darkbrown/70"
+                    ? "bg-emerald-600 text-white font-bold shadow-md shadow-emerald-600/20"
+                    : "bg-slate-50 border border-slate-200 hover:border-emerald-500 text-slate-700"
                 }`}
               >
-                <span className="text-xs uppercase tracking-wider font-semibold">Operations & Shell Disposal</span>
-                <CheckCircle className={`w-4 h-4 ${activeTab === "logistics" ? "text-cream" : "text-brandgreen"}`} />
+                <span className="text-xs uppercase tracking-wider font-bold">Operations & Shell Disposal</span>
+                <CheckCircle className={`w-4 h-4 ${activeTab === "logistics" ? "text-white" : "text-emerald-600"}`} />
               </button>
             </div>
           </div>
 
           {/* Benefits Content Display */}
           <div className="lg:col-span-7">
-            <div className="award-card-container">
-              <div className="glass-card rounded-[1.4rem] p-8 md:p-12 min-h-[380px] flex flex-col justify-between tab-content">
-                
-                {activeTab === "benefits" && (
-                  <div>
-                    <div className="bg-brandgreen/10 text-brandgreen w-12 h-12 rounded-xl flex items-center justify-center mb-6">
-                      <Star className="w-6 h-6" />
-                    </div>
-                    <h3 className="font-serif text-2xl md:text-3xl font-bold text-gold mb-4">
-                      Preferred Pricing Rates & Blocks
-                    </h3>
-                    <p className="text-darkbrown/85 leading-relaxed mb-6 text-sm md:text-base">
-                      Event Planners receive dedicated B2B seasonal pricing cards and commissions. Additionally, we safeguard priority scheduling blocks for verified recurring planners during busy auspicious wedding seasons in India (Nov - Feb).
-                    </p>
-                    <ul className="space-y-3.5 text-xs text-darkbrown/70 font-medium uppercase tracking-wider">
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Guaranteed date holds</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Volume commissions on bulk orders</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Multi-day destination package splits</li>
-                    </ul>
+            <div className="bg-slate-50 border border-slate-200 rounded-[2rem] p-8 md:p-12 min-h-[380px] flex flex-col justify-between tab-content shadow-sm">
+              
+              {activeTab === "benefits" && (
+                <div>
+                  <div className="bg-emerald-100 text-emerald-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 border border-emerald-200">
+                    <Star className="w-6 h-6 fill-amber-500 text-amber-500" />
                   </div>
-                )}
-
-                {activeTab === "styling" && (
-                  <div>
-                    <div className="bg-brandgreen/10 text-brandgreen w-12 h-12 rounded-xl flex items-center justify-center mb-6">
-                      <Sparkles className="w-6 h-6" />
-                    </div>
-                    <h3 className="font-serif text-2xl md:text-3xl font-bold text-gold mb-4">
-                      Thematic & Monogram Coordinates
-                    </h3>
-                    <p className="text-darkbrown/85 leading-relaxed mb-6 text-sm md:text-base">
-                      We coordinate aesthetic styling with decor vendor leads. From supplying digital mockups of custom couple monograms to draping wood carts in matching pastel floral coordinates or custom foliage, we guarantee visual harmony.
-                    </p>
-                    <ul className="space-y-3.5 text-xs text-darkbrown/70 font-medium uppercase tracking-wider">
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Shared PNG/SVG monogram templates</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Customized wood signs & easel titles</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Theme floral coordinates on counter bases</li>
-                    </ul>
-                  </div>
-                )}
-
-                {activeTab === "logistics" && (
-                  <div>
-                    <div className="bg-brandgreen/10 text-brandgreen w-12 h-12 rounded-xl flex items-center justify-center mb-6">
-                      <ShieldCheck className="w-6 h-6" />
-                    </div>
-                    <h3 className="font-serif text-2xl md:text-3xl font-bold text-gold mb-4">
-                      5-Star Hospitality Compliance
-                    </h3>
-                    <p className="text-darkbrown/85 leading-relaxed mb-6 text-sm md:text-base">
-                      Our trained service team operates in premium hotel environments with a focus on hygiene and punctuality. We handle shell packing in secure heavy-duty garbage bags at the counter base, fulfilling 5-star venue housekeeping codes.
-                    </p>
-                    <ul className="space-y-3.5 text-xs text-darkbrown/70 font-medium uppercase tracking-wider">
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Uniformed host staff with service gloves</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Heavy-duty garbage bagging inclusion</li>
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-brandgreen" /> Adherence to strict banquet time restrictions</li>
-                    </ul>
-                  </div>
-                )}
-
-                <div className="pt-6 border-t border-white/5 flex justify-end">
-                  <a
-                    href="#enquiry-form"
-                    className="text-xs font-bold text-gold uppercase tracking-widest flex items-center gap-1.5 hover:text-brandgreen transition-colors"
-                  >
-                    Partner With Us Now <ArrowRight className="w-4 h-4" />
-                  </a>
+                  <h3 className="font-serif text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+                    Preferred Pricing Rates & Dates
+                  </h3>
+                  <p className="text-slate-700 leading-relaxed mb-6 text-sm md:text-base font-medium">
+                    Event Planners receive dedicated B2B seasonal pricing cards and commissions. Additionally, we safeguard priority scheduling blocks for verified recurring planners during busy auspicious wedding seasons in India (Nov - Feb).
+                  </p>
+                  <ul className="space-y-3.5 text-xs text-slate-700 font-bold uppercase tracking-wider">
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Guaranteed date holds</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Volume commissions on bulk orders</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Multi-day destination package splits</li>
+                  </ul>
                 </div>
+              )}
 
+              {activeTab === "styling" && (
+                <div>
+                  <div className="bg-amber-100 text-amber-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 border border-amber-200">
+                    <Sparkles className="w-6 h-6 text-amber-600" />
+                  </div>
+                  <h3 className="font-serif text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+                    Thematic & Monogram Coordinates
+                  </h3>
+                  <p className="text-slate-700 leading-relaxed mb-6 text-sm md:text-base font-medium">
+                    We coordinate aesthetic styling with decor vendor leads. From supplying digital mockups of custom couple monograms to draping wood carts in matching pastel floral coordinates or custom foliage, we guarantee visual harmony.
+                  </p>
+                  <ul className="space-y-3.5 text-xs text-slate-700 font-bold uppercase tracking-wider">
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Shared PNG/SVG monogram templates</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Customized wood signs & easel titles</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Theme floral coordinates on counter bases</li>
+                  </ul>
+                </div>
+              )}
+
+              {activeTab === "logistics" && (
+                <div>
+                  <div className="bg-emerald-100 text-emerald-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 border border-emerald-200">
+                    <ShieldCheck className="w-6 h-6 text-emerald-700" />
+                  </div>
+                  <h3 className="font-serif text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+                    5-Star Hospitality Compliance
+                  </h3>
+                  <p className="text-slate-700 leading-relaxed mb-6 text-sm md:text-base font-medium">
+                    Our trained service team operates in premium hotel environments with a focus on hygiene and punctuality. We handle shell packing in secure heavy-duty garbage bags at the counter base, fulfilling 5-star venue housekeeping codes.
+                  </p>
+                  <ul className="space-y-3.5 text-xs text-slate-700 font-bold uppercase tracking-wider">
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Uniformed host staff with service gloves</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Heavy-duty garbage bagging inclusion</li>
+                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600" /> Adherence to strict banquet time restrictions</li>
+                  </ul>
+                </div>
+              )}
+
+              <div className="pt-6 border-t border-slate-200 flex justify-end">
+                <a
+                  href="#enquiry-form"
+                  className="text-xs font-bold text-amber-600 uppercase tracking-widest flex items-center gap-1.5 hover:text-emerald-700 transition-colors"
+                >
+                  Partner With Us Now <ArrowRight className="w-4 h-4" />
+                </a>
               </div>
+
             </div>
           </div>
         </div>
 
         {/* Partnership Inquiry Portal Form */}
-        <div id="enquiry-form" className="max-w-4xl mx-auto relative z-10">
-          <div className="award-card-container form-container">
-            <div className="glass-card rounded-[3rem] p-8 md:p-16 relative backdrop-blur-md">
-              <div className="absolute top-0 left-0 w-64 h-64 bg-brandgreen/5 rounded-full blur-[80px] pointer-events-none"></div>
+        <div id="enquiry-form" className="glass-card bg-white border border-slate-200/80 rounded-[36px] p-8 md:p-14 shadow-xl max-w-4xl mx-auto">
+          <div className="text-center max-w-xl mx-auto mb-12">
+            <Handshake className="w-12 h-12 text-amber-600 mx-auto mb-4" />
+            <h2 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-3">Partner With Aura Coco</h2>
+            <p className="text-slate-600 text-sm font-medium">Join our B2B network of event planners, luxury caterers, and 5-star venue directors in Bangalore.</p>
+          </div>
 
-              <div className="text-center max-w-xl mx-auto mb-12">
-                <span className="bg-brandgreen/15 text-brandgreen px-3.5 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase inline-block border border-brandgreen/20 mb-4">
-                  Registration Desk
-                </span>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mb-4">
-                  Join Our Luxury Network
-                </h2>
-                <p className="text-sm text-darkbrown/60 leading-relaxed">
-                  Submit your agency or hospitality brand details below to unlock wholesale catalogs, commission guidelines, and event styling guides.
-                </p>
+          {isSubmitted ? (
+            <div className="bg-emerald-50 border border-emerald-200 text-emerald-900 p-8 rounded-2xl text-center shadow-sm">
+              <h3 className="font-serif text-2xl font-bold mb-2 text-emerald-800">Partnership Request Received!</h3>
+              <p className="text-slate-700 text-sm">Thank you, {formData.contactName}. Our partner director will contact you within 12 hours.</p>
+            </div>
+          ) : (
+            <form onSubmit={handleFormSubmit} className="space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Company / Agency Name *</label>
+                  <input
+                    type="text"
+                    name="companyName"
+                    value={formData.companyName}
+                    onChange={handleInputChange}
+                    className={`w-full bg-slate-50 border rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors ${
+                      errors.companyName ? "border-red-500" : "border-slate-300"
+                    }`}
+                    placeholder="e.g. Royal Weddings & Events"
+                  />
+                  {errors.companyName && <p className="text-red-500 text-xs mt-1 font-medium">{errors.companyName}</p>}
+                </div>
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Contact Person Name *</label>
+                  <input
+                    type="text"
+                    name="contactName"
+                    value={formData.contactName}
+                    onChange={handleInputChange}
+                    className={`w-full bg-slate-50 border rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors ${
+                      errors.contactName ? "border-red-500" : "border-slate-300"
+                    }`}
+                    placeholder="e.g. Ananya Sharma"
+                  />
+                  {errors.contactName && <p className="text-red-500 text-xs mt-1 font-medium">{errors.contactName}</p>}
+                </div>
               </div>
 
-              {isSubmitted ? (
-                <div className="min-h-[300px] flex flex-col items-center justify-center text-center py-12 animate-fade-in">
-                  <div className="bg-brandgreen/10 border border-brandgreen/20 text-brandgreen w-20 h-20 rounded-full flex items-center justify-center mb-6">
-                    <CheckCircle className="w-10 h-10 animate-bounce" />
-                  </div>
-                  <h3 className="font-serif text-2xl font-bold text-gold mb-3">Enquiry Lodged!</h3>
-                  <p className="text-darkbrown/70 max-w-sm leading-relaxed mb-6">
-                    Thank you. We have sent an introductory B2B partner packet to your email address. Our coordinator will contact you shortly.
-                  </p>
-                  <span className="text-[10px] uppercase text-darkbrown/40 tracking-widest font-bold">Auto-resets in a few seconds...</span>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Email Address *</label>
+                  <input
+                    type="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleInputChange}
+                    className={`w-full bg-slate-50 border rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors ${
+                      errors.email ? "border-red-500" : "border-slate-300"
+                    }`}
+                    placeholder="e.g. info@agency.com"
+                  />
+                  {errors.email && <p className="text-red-500 text-xs mt-1 font-medium">{errors.email}</p>}
                 </div>
-              ) : (
-                <form onSubmit={handleFormSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    {/* Company Name */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Company / Brand Name</label>
-                      <input
-                        type="text"
-                        name="companyName"
-                        value={formData.companyName}
-                        onChange={handleInputChange}
-                        className={`w-full bg-white/[0.02] border rounded-2xl py-3.5 px-5 text-sm text-darkbrown focus:outline-none focus:border-gold transition-colors ${
-                          errors.companyName ? "border-red-500/50" : "border-white/10"
-                        }`}
-                        placeholder="e.g. Dream Weddings Co."
-                      />
-                      {errors.companyName && <p className="text-red-500/70 text-xs mt-1.5 font-medium">{errors.companyName}</p>}
-                    </div>
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Phone Number *</label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleInputChange}
+                    className={`w-full bg-slate-50 border rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors ${
+                      errors.phone ? "border-red-500" : "border-slate-300"
+                    }`}
+                    placeholder="e.g. +91 98765 43210"
+                  />
+                  {errors.phone && <p className="text-red-500 text-xs mt-1 font-medium">{errors.phone}</p>}
+                </div>
+              </div>
 
-                    {/* Contact Person */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Contact Name</label>
-                      <input
-                        type="text"
-                        name="contactName"
-                        value={formData.contactName}
-                        onChange={handleInputChange}
-                        className={`w-full bg-white/[0.02] border rounded-2xl py-3.5 px-5 text-sm text-darkbrown focus:outline-none focus:border-gold transition-colors ${
-                          errors.contactName ? "border-red-500/50" : "border-white/10"
-                        }`}
-                        placeholder="e.g. Ramesh Kumar"
-                      />
-                      {errors.contactName && <p className="text-red-500/70 text-xs mt-1.5 font-medium">{errors.contactName}</p>}
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    {/* Email */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">B2B Email Address</label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleInputChange}
-                        className={`w-full bg-white/[0.02] border rounded-2xl py-3.5 px-5 text-sm text-darkbrown focus:outline-none focus:border-gold transition-colors ${
-                          errors.email ? "border-red-500/50" : "border-white/10"
-                        }`}
-                        placeholder="hello@company.com"
-                      />
-                      {errors.email && <p className="text-red-500/70 text-xs mt-1.5 font-medium">{errors.email}</p>}
-                    </div>
-
-                    {/* Phone */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Mobile Phone Number</label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleInputChange}
-                        className={`w-full bg-white/[0.02] border rounded-2xl py-3.5 px-5 text-sm text-darkbrown focus:outline-none focus:border-gold transition-colors ${
-                          errors.phone ? "border-red-500/50" : "border-white/10"
-                        }`}
-                        placeholder="e.g. +91 98765 43210"
-                      />
-                      {errors.phone && <p className="text-red-500/70 text-xs mt-1.5 font-medium">{errors.phone}</p>}
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    {/* Partner Type */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Partner Category</label>
-                      <select
-                        name="partnerType"
-                        value={formData.partnerType}
-                        onChange={handleInputChange}
-                        className="w-full bg-[#030806] border border-white/10 rounded-2xl py-3.5 px-5 text-sm text-darkbrown/90 focus:outline-none focus:border-gold transition-colors cursor-pointer"
-                      >
-                        <option value="Wedding Planner">Wedding Planner / Event Director</option>
-                        <option value="Hotel Manager">Hotel Banquets Manager</option>
-                        <option value="Caterer">Luxury Caterer</option>
-                        <option value="Corporate Marketer">Corporate Marketing Agent</option>
-                        <option value="Other">Other / Individual Planner</option>
-                      </select>
-                    </div>
-
-                    {/* Event Frequency */}
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Estimated Event Volume</label>
-                      <select
-                        name="eventFrequency"
-                        value={formData.eventFrequency}
-                        onChange={handleInputChange}
-                        className="w-full bg-[#030806] border border-white/10 rounded-2xl py-3.5 px-5 text-sm text-darkbrown/90 focus:outline-none focus:border-gold transition-colors cursor-pointer"
-                      >
-                        <option value="Less than 5 events/year">Less than 5 premium events/year</option>
-                        <option value="5-15 events/year">5 to 15 premium events/year</option>
-                        <option value="15+ events/year">15+ premium events/year</option>
-                      </select>
-                    </div>
-                  </div>
-
-                  {/* Message */}
-                  <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-darkbrown/60 mb-2">Collaborative Notes / Message</label>
-                    <textarea
-                      name="message"
-                      value={formData.message}
-                      onChange={handleInputChange}
-                      rows="4"
-                      className="w-full bg-white/[0.02] border border-white/10 rounded-2xl py-3.5 px-5 text-sm text-darkbrown focus:outline-none focus:border-gold transition-colors resize-none"
-                      placeholder="Specify typical event venues, decor styles, or details you wish to discuss..."
-                    ></textarea>
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="w-full bg-gradient-to-r from-brandgreen to-[#10B981] hover:from-gold hover:to-[#F6E3B4] text-cream hover:text-cream font-bold py-4 rounded-2xl transition-all duration-500 flex items-center justify-center gap-2 tracking-wide uppercase text-xs cursor-pointer shadow-lg shadow-brandgreen/10"
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Partner Category</label>
+                  <select
+                    name="partnerType"
+                    value={formData.partnerType}
+                    onChange={handleInputChange}
+                    className="w-full bg-slate-50 border border-slate-300 rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors cursor-pointer"
                   >
-                    Submit Partnership Request <Send className="w-4 h-4" />
-                  </button>
-                </form>
-              )}
+                    <option value="Wedding Planner">Wedding Planner / Event Director</option>
+                    <option value="Hotel Manager">Hotel Banquets Manager</option>
+                    <option value="Caterer">Luxury Caterer</option>
+                    <option value="Corporate Marketer">Corporate Marketing Agent</option>
+                    <option value="Other">Other / Individual Planner</option>
+                  </select>
+                </div>
 
-            </div>
-          </div>
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Estimated Event Volume</label>
+                  <select
+                    name="eventFrequency"
+                    value={formData.eventFrequency}
+                    onChange={handleInputChange}
+                    className="w-full bg-slate-50 border border-slate-300 rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors cursor-pointer"
+                  >
+                    <option value="Less than 5 events/year">Less than 5 premium events/year</option>
+                    <option value="5-15 events/year">5 to 15 premium events/year</option>
+                    <option value="15+ events/year">15+ premium events/year</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Collaborative Notes / Message</label>
+                <textarea
+                  name="message"
+                  value={formData.message}
+                  onChange={handleInputChange}
+                  rows="4"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-2xl py-3.5 px-5 text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors resize-none"
+                  placeholder="Specify typical event venues, decor styles, or details you wish to discuss..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                className="w-full bg-emerald-600 hover:bg-amber-500 hover:text-slate-950 text-white font-bold py-4 rounded-2xl transition-all duration-500 flex items-center justify-center gap-2 tracking-wide uppercase text-xs cursor-pointer shadow-lg shadow-emerald-600/20"
+              >
+                Submit Partnership Request <Send className="w-4 h-4" />
+              </button>
+            </form>
+          )}
         </div>
 
       </div>
 
-      {/* Side-Drawer Modal for Collaboration Case Studies */}
+      {/* Partner Detail Modal */}
       {activePartnerIdx !== null && (
-        <div
-          onClick={() => setActivePartnerIdx(null)}
-          className="fixed inset-0 z-50 bg-black/96 backdrop-blur-md flex items-center justify-end transition-all duration-500"
-        >
-          {/* Drawer Body Container */}
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-2xl h-screen bg-[#050D0A]/95 border-l border-white/10 backdrop-blur-lg flex flex-col justify-between p-8 md:p-12 relative overflow-y-auto no-scrollbar animate-fade-in"
-          >
-            {/* Background ambient glow */}
-            <div className="absolute top-0 right-0 w-64 h-64 bg-brandgreen/10 rounded-full blur-[80px] pointer-events-none"></div>
+        <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-md z-50 flex items-center justify-center p-6 animate-fade-in">
+          <div className="bg-white border border-slate-200 rounded-[36px] max-w-2xl w-full p-8 md:p-12 relative shadow-2xl">
+            <button
+              onClick={() => setActivePartnerIdx(null)}
+              className="absolute top-6 right-6 p-2 rounded-full hover:bg-slate-100 text-slate-500 hover:text-slate-900 transition-colors cursor-pointer"
+            >
+              <X className="w-6 h-6" />
+            </button>
 
-            {/* Header / Close button */}
-            <div>
-              <div className="flex items-center justify-between border-b border-white/10 pb-6 mb-8">
-                <span className="text-[10px] tracking-widest text-gold uppercase font-bold bg-gold/10 border border-gold/20 px-3.5 py-1.5 rounded-full flex items-center gap-1.5">
-                  <Handshake className="w-3.5 h-3.5" /> Collaboration Profile
-                </span>
-                
-                <button
-                  onClick={() => setActivePartnerIdx(null)}
-                  className="text-white/50 hover:text-gold p-2.5 rounded-full cursor-pointer transition-colors bg-white/5 border border-white/10 hover:border-gold/40"
-                >
-                  <X className="w-5 h-5" />
-                </button>
+            <span className="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 inline-block mb-3">
+              {partners[activePartnerIdx].type}
+            </span>
+            <h3 className="font-serif text-3xl font-bold text-slate-900 mb-2">{partners[activePartnerIdx].name}</h3>
+            <p className="text-xs text-slate-500 font-semibold mb-6">{partners[activePartnerIdx].location}</p>
+            
+            <p className="text-slate-700 leading-relaxed text-sm mb-6 font-medium">{partners[activePartnerIdx].story}</p>
+            
+            <div className="grid grid-cols-2 gap-4 mb-6">
+              <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-center">
+                <span className="text-[10px] uppercase font-bold text-slate-400 block mb-1">Volume Delivered</span>
+                <span className="font-serif text-lg font-bold text-emerald-700">{partners[activePartnerIdx].volume}</span>
               </div>
-
-              {/* Title, Category & Location */}
-              <div className="mb-8">
-                <span className="text-xs font-bold text-brandgreen uppercase tracking-wider mb-2 block">
-                  {partners[activePartnerIdx].type}
-                </span>
-                <h3 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mb-3">
-                  {partners[activePartnerIdx].name}
-                </h3>
-                <p className="text-xs text-darkbrown/40 font-semibold uppercase tracking-wider flex items-center gap-1">
-                  <Building className="w-3.5 h-3.5 text-brandgreen" /> {partners[activePartnerIdx].location}
-                </p>
-              </div>
-
-              {/* Story */}
-              <div className="space-y-6 mb-8">
-                <div>
-                  <h4 className="text-xs uppercase tracking-widest text-gold font-bold mb-2">Collaboration Summary</h4>
-                  <p className="text-sm md:text-base text-darkbrown/85 leading-relaxed">
-                    {partners[activePartnerIdx].story}
-                  </p>
-                </div>
-
-                {/* Highlight Quote */}
-                <div className="bg-white/[0.02] border-l-2 border-gold rounded-r-2xl p-5 md:p-6 italic text-sm md:text-base text-darkbrown/80 font-medium leading-relaxed my-6">
-                  "{partners[activePartnerIdx].quote}"
-                  <span className="block text-xs uppercase tracking-widest text-gold font-bold not-italic mt-3">
-                    — Banquet / Planner Director Quote
-                  </span>
-                </div>
-
-                <div>
-                  <h4 className="text-xs uppercase tracking-widest text-gold font-bold mb-2.5">Joint Metrics & Outcome</h4>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="bg-white/5 rounded-xl p-4 border border-white/5">
-                      <span className="text-[10px] uppercase text-darkbrown/40 block tracking-wider font-semibold">Service Volume</span>
-                      <p className="text-base font-bold text-darkbrown mt-1">{partners[activePartnerIdx].volume}</p>
-                    </div>
-                    <div className="bg-white/5 rounded-xl p-4 border border-white/5">
-                      <span className="text-[10px] uppercase text-darkbrown/40 block tracking-wider font-semibold">Quality Index</span>
-                      <p className="text-base font-bold text-darkbrown mt-1">{partners[activePartnerIdx].metricScore}</p>
-                    </div>
-                    <div className="bg-white/5 rounded-xl p-4 border border-white/5">
-                      <span className="text-[10px] uppercase text-darkbrown/40 block tracking-wider font-semibold">Counter Configuration</span>
-                      <p className="text-xs font-bold text-gold mt-1 leading-snug">{partners[activePartnerIdx].setup}</p>
-                    </div>
-                    <div className="bg-white/5 rounded-xl p-4 border border-white/5">
-                      <span className="text-[10px] uppercase text-darkbrown/40 block tracking-wider font-semibold">Special Highlight</span>
-                      <p className="text-xs font-bold text-gold mt-1 leading-snug">{partners[activePartnerIdx].highlight}</p>
-                    </div>
-                  </div>
-                </div>
+              <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-center">
+                <span className="text-[10px] uppercase font-bold text-slate-400 block mb-1">Quality Benchmark</span>
+                <span className="font-serif text-lg font-bold text-amber-600">{partners[activePartnerIdx].metricScore}</span>
               </div>
             </div>
 
-            {/* B2B Contact Link inside Drawer */}
-            <div className="border-t border-white/10 pt-6 mt-8">
-              <a
-                href="#enquiry-form"
-                onClick={() => setActivePartnerIdx(null)}
-                className="w-full bg-gradient-to-r from-brandgreen to-[#10B981] hover:from-gold hover:to-[#F6E3B4] text-cream hover:text-cream font-bold py-3.5 rounded-2xl flex items-center justify-center gap-2 transition-all duration-500 text-xs tracking-wider uppercase"
-              >
-                Inquire For Venue Partnership <ArrowRight className="w-4 h-4" />
-              </a>
+            <div className="bg-amber-50 p-4 rounded-2xl border border-amber-200 italic text-slate-800 text-xs leading-relaxed">
+              "{partners[activePartnerIdx].quote}"
             </div>
-
           </div>
         </div>
       )}
-
     </div>
   );
 }
-

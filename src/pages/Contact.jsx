@@ -16,6 +16,7 @@ export default function Contact() {
   });
   const [submitted, setSubmitted] = useState(false);
   const infoRef = useRef(null);
+  const formRef = useRef(null);
 
   useEffect(() => {
     gsap.fromTo(
@@ -23,6 +24,13 @@ export default function Contact() {
       { y: 30, opacity: 0 },
       { y: 0, opacity: 1, duration: 0.6, stagger: 0.15, ease: "power2.out" }
     );
+    if (formRef.current) {
+      gsap.fromTo(
+        formRef.current,
+        { y: 30, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.8, delay: 0.2, ease: "power2.out" }
+      );
+    }
   }, []);
 
   const handleInputChange = (e) => {
@@ -84,24 +92,24 @@ export default function Contact() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#030806] text-[#ECEFEF] pt-32 pb-24 px-6 md:px-12">
+    <div className="relative min-h-screen bg-[#FAFAF9] text-slate-900 pt-32 pb-24 px-6 md:px-12">
       <FloatingLeaves />
 
       {/* Ambient background glows */}
-      <div className="glow-blob w-96 h-96 bg-brandgreen/15 top-10 left-10"></div>
-      <div className="glow-blob w-96 h-96 bg-gold/5 bottom-10 right-10"></div>
+      <div className="glow-blob w-96 h-96 bg-emerald-500/10 top-10 left-10"></div>
+      <div className="glow-blob w-96 h-96 bg-amber-500/10 bottom-10 right-10"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
 
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="bg-brandgreen/10 text-gold px-4 py-1.5 rounded-full text-sm font-semibold tracking-wider uppercase inline-block border border-gold/20 mb-4">
+          <span className="bg-amber-100 text-amber-800 px-4 py-1.5 rounded-full text-sm font-bold tracking-wider uppercase inline-block border border-amber-200 mb-4 shadow-sm">
             Connect
           </span>
-          <h1 className="font-serif text-4xl md:text-6xl font-bold text-[#ECEFEF] mb-6">
+          <h1 className="font-serif text-4xl md:text-6xl font-bold text-slate-900 mb-6">
             Get In Touch
           </h1>
-          <p className="text-lg text-[#ECEFEF]/70 leading-relaxed">
+          <p className="text-lg text-slate-600 font-medium leading-relaxed">
             Ready to treat your guests to premium engraved coconuts? Fill out the form or reach us directly.
           </p>
         </div>
@@ -111,80 +119,74 @@ export default function Contact() {
           {/* Support Info */}
           <div ref={infoRef} className="lg:col-span-5 flex flex-col space-y-8">
 
-            <div className="bg-gradient-to-br from-[#072216] to-[#030806] border border-white/10 text-white rounded-[30px] p-8 shadow-xl flex flex-col space-y-6">
-              <h2 className="font-serif text-2xl font-bold text-gold">Contact Details</h2>
+            <div className="bg-gradient-to-br from-emerald-900 via-emerald-950 to-slate-950 border border-emerald-800 text-white rounded-[30px] p-8 shadow-xl flex flex-col space-y-6">
+              <h2 className="font-serif text-2xl font-bold text-amber-400">Contact Details</h2>
 
               <div className="flex items-center space-x-4">
-                <div className="bg-white/10 p-3 rounded-full text-gold shrink-0">
+                <div className="bg-white/10 p-3 rounded-full text-amber-400 shrink-0">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-[#ECEFEF]/50 uppercase tracking-widest">Call or WhatsApp</p>
-                  <a href="tel:+919538648911" className="text-lg font-bold hover:text-gold transition-colors">+91 95386 48911</a>
+                  <p className="text-xs text-slate-300 uppercase tracking-widest font-semibold">Call or WhatsApp</p>
+                  <a href="tel:+919538648911" className="text-lg font-bold hover:text-amber-400 transition-colors">+91 95386 48911</a>
                 </div>
               </div>
 
               <div className="flex items-center space-x-4">
-                <div className="bg-white/10 p-3 rounded-full text-gold shrink-0">
+                <div className="bg-white/10 p-3 rounded-full text-amber-400 shrink-0">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-[#ECEFEF]/50 uppercase tracking-widest">Email Address</p>
-                  <a href="mailto:hello@auracoco.in" className="text-lg font-bold hover:text-gold transition-colors">hello@auracoco.in</a>
+                  <p className="text-xs text-slate-300 uppercase tracking-widest font-semibold">Email Address</p>
+                  <a href="mailto:hello@auracoco.in" className="text-lg font-bold hover:text-amber-400 transition-colors">hello@auracoco.in</a>
                 </div>
               </div>
 
               <div className="flex items-center space-x-4">
-                <div className="bg-white/10 p-3 rounded-full text-gold shrink-0">
+                <div className="bg-white/10 p-3 rounded-full text-amber-400 shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-[#ECEFEF]/50 uppercase tracking-widest">Service Area</p>
+                  <p className="text-xs text-slate-300 uppercase tracking-widest font-semibold">Service Area</p>
                   <p className="text-lg font-bold">Bangalore City, Karnataka</p>
                 </div>
               </div>
             </div>
 
             {/* Working Hours */}
-            <div className="glass-card border border-white/5 rounded-[30px] p-8 shadow-md flex flex-col space-y-6">
-              <h2 className="font-serif text-2xl font-bold text-[#ECEFEF] flex items-center">
-                <Clock className="w-6 h-6 text-gold mr-2" />
-                Working Hours
+            <div className="glass-card bg-white border border-slate-200/80 rounded-[30px] p-8 shadow-md flex flex-col space-y-6">
+              <h2 className="font-serif text-2xl font-bold text-slate-900 flex items-center">
+                <Clock className="w-6 h-6 text-amber-600 mr-3" /> Working Hours
               </h2>
-              <div className="grid grid-cols-2 gap-4 text-sm">
-                <div>
-                  <p className="font-semibold text-gold">Weekdays</p>
-                  <p className="text-[#ECEFEF]/65">Monday - Friday</p>
-                  <p className="text-brandgreen font-bold mt-1">08:30 - 20:00</p>
+              <div className="space-y-3 text-sm text-slate-600 font-medium">
+                <div className="flex justify-between border-b border-slate-100 pb-2">
+                  <span>Monday - Friday</span>
+                  <span className="font-bold text-slate-900">8:30 AM - 8:00 PM</span>
                 </div>
-                <div>
-                  <p className="font-semibold text-gold">Weekends</p>
-                  <p className="text-[#ECEFEF]/65">Saturday - Sunday</p>
-                  <p className="text-brandgreen font-bold mt-1">09:30 - 21:30</p>
+                <div className="flex justify-between">
+                  <span>Saturday - Sunday</span>
+                  <span className="font-bold text-slate-900">9:30 AM - 9:30 PM</span>
                 </div>
               </div>
             </div>
 
           </div>
 
-          {/* Form container */}
-          <div className="lg:col-span-7">
-            <div className="glass-card border border-white/10 rounded-[30px] p-8 md:p-12 shadow-xl">
-              <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#ECEFEF] mb-6">Booking Inquiry Form</h2>
+          {/* Form */}
+          <div ref={formRef} className="lg:col-span-7">
+            <div className="glass-card bg-white border border-slate-200/80 rounded-[30px] p-8 md:p-12 shadow-xl">
+              <h2 className="font-serif text-2xl md:text-3xl font-bold text-slate-900 mb-6">Send An Enquiry</h2>
 
               {submitted ? (
-                <div className="bg-[#072216] border border-gold/20 text-white p-8 rounded-2xl text-center shadow-md animate-fade-in">
-                  <h3 className="font-serif text-2xl font-bold mb-2 text-gold">Enquiry Sent!</h3>
-                  <p className="text-[#ECEFEF]/85 mb-4">
-                    Thank you {formData.firstName}. We will get back to you with custom catalog templates and quotation options within 24 hours.
-                  </p>
-                  <div className="w-12 h-12 border-4 border-t-gold border-white/20 rounded-full animate-spin mx-auto mt-4"></div>
+                <div className="bg-emerald-50 border border-emerald-200 text-emerald-900 p-8 rounded-2xl text-center shadow-sm animate-fade-in">
+                  <h3 className="font-serif text-2xl font-bold mb-2 text-emerald-800">Thank you, {formData.firstName}!</h3>
+                  <p className="text-slate-700">We have received your event inquiry and will contact you within 24 hours.</p>
                 </div>
               ) : (
                 <form onSubmit={handleFormSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">First Name *</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">First Name *</label>
                       <input
                         type="text"
                         name="firstName"
@@ -192,25 +194,25 @@ export default function Contact() {
                         value={formData.firstName}
                         onChange={handleInputChange}
                         placeholder="Enter first name"
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Last Name</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">Last Name</label>
                       <input
                         type="text"
                         name="lastName"
                         value={formData.lastName}
                         onChange={handleInputChange}
                         placeholder="Enter last name"
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                       />
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Phone / Mobile *</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">Phone / Mobile *</label>
                       <input
                         type="tel"
                         name="phone"
@@ -218,64 +220,64 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={handleInputChange}
                         placeholder="Enter phone number"
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Email Address</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">Email Address</label>
                       <input
                         type="email"
                         name="email"
                         value={formData.email}
                         onChange={handleInputChange}
                         placeholder="Enter email address"
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                       />
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Event Date</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">Event Date</label>
                       <input
                         type="date"
                         name="eventDate"
                         value={formData.eventDate}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Estimated Guest Count</label>
+                      <label className="block text-sm font-bold text-slate-800 mb-2">Estimated Guest Count</label>
                       <select
                         name="guestCount"
                         value={formData.guestCount}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold transition-colors text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors text-sm cursor-pointer"
                       >
-                        <option value="50" className="bg-[#030806]">50 - 100 guests</option>
-                        <option value="100" className="bg-[#030806]">100 - 200 guests</option>
-                        <option value="200" className="bg-[#030806]">200 - 300 guests</option>
-                        <option value="300" className="bg-[#030806]">300+ guests</option>
+                        <option value="50" className="bg-white text-slate-900">50 - 100 guests</option>
+                        <option value="100" className="bg-white text-slate-900">100 - 200 guests</option>
+                        <option value="200" className="bg-white text-slate-900">200 - 300 guests</option>
+                        <option value="300" className="bg-white text-slate-900">300+ guests</option>
                       </select>
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-[#ECEFEF] mb-2">Your Message</label>
+                    <label className="block text-sm font-bold text-slate-800 mb-2">Your Message</label>
                     <textarea
                       name="message"
                       rows="4"
                       value={formData.message}
                       onChange={handleInputChange}
                       placeholder="Share particulars about your event themes, styling preferences, or design branding..."
-                      className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white focus:outline-none focus:border-gold placeholder-white/30 transition-colors text-sm"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 placeholder-slate-400 transition-colors text-sm"
                     ></textarea>
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full bg-brandgreen hover:bg-gold hover:text-[#030806] text-white font-bold py-4 rounded-xl shadow-lg transition-colors duration-300 flex items-center justify-center space-x-2 cursor-pointer"
+                    className="w-full bg-emerald-600 hover:bg-amber-500 hover:text-slate-950 text-white font-bold py-4 rounded-xl shadow-lg transition-colors duration-300 flex items-center justify-center space-x-2 cursor-pointer"
                   >
                     <span>Submit Request</span>
                     <Send className="w-4 h-4" />

@@ -45,12 +45,12 @@ function AppContent() {
   return (
     <>
       {loading && (
-        <Loader 
-          onComplete={handleLoaderComplete} 
-          duration={isFirstLoad ? 2500 : 900} 
+        <Loader
+          onComplete={handleLoaderComplete}
+          duration={isFirstLoad ? 2500 : 900}
         />
       )}
-      
+
       <div className={`transition-opacity duration-700 ${loading ? "opacity-0 h-screen overflow-hidden" : "opacity-100"}`}>
         <ScrollToTop />
         <div className="flex flex-col min-h-screen bg-[#FCFBF7]">
