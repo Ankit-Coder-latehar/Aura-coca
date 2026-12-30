@@ -68,9 +68,9 @@ export default function Navbar() {
       : "text-[#ECEFEF]/85 hover:text-gold font-medium relative py-1.5 text-[15px] md:text-[16px] tracking-wide transition-all duration-300 after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-0 after:h-1.5 after:rounded-full after:bg-gold hover:after:w-1.5";
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 w-full px-4 md:px-8 py-3 transition-all duration-300">
+    <nav className="fixed top-0 left-0 right-0 z-50 w-full px-3 sm:px-4 md:px-8 py-2 sm:py-3 transition-all duration-300">
       <div
-        className={`max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 rounded-full border border-white/10 bg-[#030806]/85 backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.4)] ${scrolled ? "py-2.5 px-6 md:px-8 mt-1 border-white/15 bg-[#030806]/95" : "py-3.5 px-8 md:px-10 mt-3"
+        className={`max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 rounded-full border border-white/10 bg-[#030806]/85 backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.4)] ${scrolled ? "py-2 px-4 sm:py-2.5 sm:px-6 md:px-8 mt-1 border-white/15 bg-[#030806]/95" : "py-2.5 px-4 sm:py-3.5 sm:px-8 md:px-10 mt-2 sm:mt-3"
           }`}
       >
         {/* Desktop Left Links */}
@@ -82,13 +82,13 @@ export default function Navbar() {
 
         {/* Center Logo */}
         <div className="flex items-center justify-between lg:justify-center w-full lg:w-1/3">
-          <Link to="/" className="flex items-center space-x-3 group">
+          <Link to="/" className="flex items-center space-x-2.5 sm:space-x-3 group">
             <img
               src="/Screenshot 2026-07-07 154733.png"
               alt="logo"
-              className="w-10 h-10 md:w-11 md:h-11 object-contain rounded-full border border-white/10 group-hover:border-gold/30 transition-colors duration-300"
+              className="w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11 object-contain rounded-full border border-white/10 group-hover:border-gold/30 transition-colors duration-300"
             />
-            <span className="font-serif text-2xl md:text-3xl font-bold tracking-tight text-[#ECEFEF]">
+            <span className="font-serif text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-[#ECEFEF]">
               Aura <span className="bg-gradient-to-r from-brandgreen via-gold to-brandgreen bg-clip-text text-transparent group-hover:brightness-110 transition-all duration-300">coco</span>
             </span>
           </Link>
@@ -96,7 +96,8 @@ export default function Navbar() {
           {/* Hamburger (Mobile) */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-[#ECEFEF] hover:text-gold transition-colors focus:outline-none"
+            aria-label="Toggle menu"
+            className="lg:hidden p-1.5 sm:p-2 text-[#ECEFEF] hover:text-gold transition-colors focus:outline-none"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
