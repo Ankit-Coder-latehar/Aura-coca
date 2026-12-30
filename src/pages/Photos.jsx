@@ -21,7 +21,7 @@ export default function Photos() {
 
   const images = [
     {
-      url: "/Screenshot 2026-07-07 154452.png",
+      url: "/hero-auracoco-cart.webp",
       title: "Monogram Laser Engraving",
       caption: "Custom Couple Name & Monogram Engraving",
       description: "Elegant, food-safe engraving of couple monograms onto clean, custom-trimmed tender coconuts. A perfect welcome gesture for luxury wedding guests.",
@@ -31,7 +31,7 @@ export default function Photos() {
       specs: "Precision laser etching • Trimmed shells",
     },
     {
-      url: "/Screenshot 2026-07-07 154536.png",
+      url: "/hero-coconut-display.jpg",
       title: "Organic Harvest Sourcing",
       caption: "Fresh Green Organic Coconuts Farm Harvest",
       description: "Handpicked premium green coconuts sourced from local, organic farms in Karnataka. Quality checks ensure maximum water volume and sweet natural taste.",
@@ -41,7 +41,7 @@ export default function Photos() {
       specs: "100% Organic • Direct sourcing",
     },
     {
-      url: "/Screenshot 2026-07-07 154555.png",
+      url: "/hero-guest-coconut.jpg",
       title: "Tiki Refreshments Counter",
       caption: "Exotic Coconut Refreshments Counter",
       description: "A beautifully styled refreshment stand featuring fresh palm leaves, wooden steps, and tropical details. Adds a beachside resort vibe to any high-end party.",
@@ -51,7 +51,7 @@ export default function Photos() {
       specs: "Uniformed service • Floral coordinates",
     },
     {
-      url: "/Screenshot 2026-07-07 154615.png",
+      url: "/hero-engraved-coconuts.jpg",
       title: "High-Yield Coconut Plantation",
       caption: "High-yield Coconut Palm Plantation Sourcing",
       description: "Our dedicated palm plantation where each coconut tree is nurtured using natural farming methods to harvest high-water-volume coconuts for our events.",
@@ -61,7 +61,7 @@ export default function Photos() {
       specs: "Monitored palm care • Eco-friendly",
     },
     {
-      url: "/Screenshot 2026-07-07 154424.png",
+      url: "/blog-hydrated-cart.webp",
       title: "Rustic Wooden Cart Setup",
       caption: "Stall Setup & Rustic Coconut Displays",
       description: "An eco-friendly rustic wooden stall featuring step-tiered coconut displays. Perfect for traditional, boho-chic, or green-themed wedding events.",
@@ -71,7 +71,7 @@ export default function Photos() {
       specs: "Modular wood display • Zero waste",
     },
     {
-      url: "/Screenshot 2026-07-07 154342.png",
+      url: "/blog-coconut-shelf.webp",
       title: "Polished Wooden Stand Display",
       caption: "Trimmed Coconuts Served on Wooden Event Stands",
       description: "Precisely trimmed coconuts resting on handcrafted wooden event stands, accented with gold straws. Made to match high-society reception styling.",
@@ -81,7 +81,7 @@ export default function Photos() {
       specs: "Handcrafted stands • Gold eco-straws",
     },
     {
-      url: "/Screenshot 2026-07-07 154355.png",
+      url: "/blog-auro-coco-cart.webp",
       title: "Exotic Floral Tiki Setup",
       caption: "Tiki-Bar Exotic Counter Setup with Flora",
       description: "Our premium Tiki Bar setup, boasting rich floral integrations, warm glowing lights, and a full bamboo structure for transportive outdoor themes.",
@@ -91,7 +91,7 @@ export default function Photos() {
       specs: "Bamboo structure • Tailored florals",
     },
     {
-      url: "/Screenshot 2026-07-07 154733.png",
+      url: "/photos-auro-beach-bar.webp",
       title: "Premium Laser Etched Branding",
       caption: "Premium Laser Engraving Custom Logo Detail",
       description: "Detailed look at the high-fidelity branding results. Safe, clean, and stunningly precise vector prints directly on the coconut surface without ink.",
@@ -101,7 +101,7 @@ export default function Photos() {
       specs: "No ink/chemicals • Food-grade",
     },
     {
-      url: "/two_tender_coconuts.png",
+      url: "/package-tender-coconuts.webp",
       title: "Artisanal Double Coco Feature",
       caption: "Artisanal Double Coconut Display",
       description: "A showcase of two beautifully trimmed coconuts with custom names and dates. Perfect as a couple photo prop or a VIP table feature.",
@@ -111,7 +111,7 @@ export default function Photos() {
       specs: "High-contrast finish • Table props",
     },
     {
-      url: "/Screenshot 2026-07-07 141457.png",
+      url: "/photos-reception-welcome.webp",
       title: "Luxury Reception Welcome Setup",
       caption: "Luxury Wedding Welcome Drink Setup",
       description: "A grand reception entryway welcome-drink counter, serving chilled custom-branded coconuts to over 500 guests upon their arrival.",
@@ -449,7 +449,7 @@ export default function Photos() {
         </div>
 
         {/* Interactive Stall Setup Customizer Section */}
-        <div className="bg-[#050D0A]/30 border border-white/5 rounded-[3rem] p-8 md:p-16 relative z-10 backdrop-blur-md mb-32">
+        <div className="bg-emerald-950 border border-emerald-900/60 rounded-[3rem] p-8 md:p-16 relative z-10 mb-32 shadow-2xl">
           <div className="absolute top-0 right-0 w-80 h-80 bg-brandgreen/5 rounded-full blur-[80px] pointer-events-none"></div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">

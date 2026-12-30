@@ -186,7 +186,7 @@ export default function Packages() {
             {/* Ambient circular soft background shadow */}
             <div className="absolute w-72 h-72 bg-emerald-500/10 rounded-full blur-[60px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-0" />
             <img
-              src="/two_tender_coconuts.png"
+              src="/package-tender-coconuts.webp"
               alt="Fresh Tender Coconuts"
               className="w-full max-w-[440px] h-auto object-contain animate-float drop-shadow-[0_20px_45px_rgba(0,0,0,0.06)] relative z-10"
             />

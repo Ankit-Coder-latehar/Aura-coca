@@ -24,76 +24,64 @@ export default function Partners() {
 
   const partners = [
     {
-      name: "JW Marriott Bangalore",
-      type: "Luxury Hotel Venue",
-      location: "Vittal Mallya Road, Bangalore",
-      summary: "Strategic coordination for multi-day premium welcome drink counters during high-society gala events.",
-      story: "For JW Marriott banquets, Aura-coca has designed a customized modular bamboo tiki stall that blends with their poolside brunch aesthetic. We manage high-throughput distribution serving up to 600 guests within short welcome windows.",
-      setup: "Double Bamboo Tiki Bar Counter",
-      metricScore: "98% Guest Rating",
-      volume: "8,500+ Coconuts Served",
-      highlight: "Seamless integration with 5-star kitchen hygiene audits.",
-      quote: "Aura-coca's setup is always the star welcome drink. Clean, precise laser branding, and highly professional staff."
+      name: "Dream Stokes",
+      type: "Luxury Event & Wedding Planners",
+      location: "Bangalore, Karnataka",
+      summary: "Bespoke welcome drink stations and custom-engraved coconut bars for curated luxury celebrations.",
+      story: "Partnering with Dream Stokes, Aura-coca designs tailored coconut bar setups that seamlessly complement their signature event aesthetics—from intimate garden soirées to grand multi-day wedding festivities.",
+      setup: "Custom Floral & Bamboo Tiki Bar",
+      metricScore: "99% Guest Rating",
+      volume: "6,500+ Coconuts Served",
+      highlight: "Custom monogram engraving matched to event stationery.",
+      quote: "Aura-coca's setup is always a highlight for our guests. Clean, precise laser branding, and highly professional staff."
     },
     {
-      name: "The Leela Palace Bangalore",
-      type: "Palatial Event Venue",
-      location: "Old Airport Road, Bangalore",
-      summary: "Royal wedding welcoming stations matching grand Indo-Saracenic architectural backdrops.",
-      story: "Operating in the grand corridors of The Leela Palace, our customizers align engraving initials directly with the couple's wedding invitations and monogram designs. We complement their floral layouts with custom rose-gold stands.",
+      name: "Idealcraft",
+      type: "Creative Event Production",
+      location: "Bangalore, Karnataka",
+      summary: "High-precision branded coconut counters for corporate galas, product launches, and milestone events.",
+      story: "Working alongside Idealcraft's production team, we deliver high-throughput refreshment stations with vector-sharp corporate logos and event hashtags laser-etched directly onto fresh tender coconuts.",
+      setup: "Sleek Teakwood & Brass Display",
+      metricScore: "98% Client Score",
+      volume: "5,200+ Coconuts Served",
+      highlight: "Fast-pass serving layout for large corporate gatherings.",
+      quote: "Excellent branding precision and reliable execution. Our clients love seeing their logos etched cleanly on fresh coconuts."
+    },
+    {
+      name: "Echoes of Earth",
+      type: "Sustainable Music & Arts Festival",
+      location: "Bangalore Outskirts",
+      summary: "100% zero-plastic, eco-friendly tender coconut hydration stations for conscious festival-goers.",
+      story: "At Echoes of Earth, sustainability is at the core. Aura-coca operates completely plastic-free coconut bars using organic compostable bamboo straws and natural wooden carts, keeping guests naturally hydrated.",
+      setup: "Minimalist Rustic Wood Eco-Cart",
+      metricScore: "100% Green Rating",
+      volume: "10,000+ Coconuts Served",
+      highlight: "Zero-waste policy with 100% compostable straws and shell recycling.",
+      quote: "Their commitment to zero-plastic, sustainable service makes them a natural fit for our festival."
+    },
+    {
+      name: "Pinkq Events",
+      type: "Boutique Wedding & Lifestyle Planners",
+      location: "Bangalore, Karnataka",
+      summary: "Chic, pastel-themed coconut carts and personalized guest-name engravings for modern celebrations.",
+      story: "Collaborating with Pinkq Events, we style vibrant, photo-ready coconut carts adorned with fresh florals and custom signage—turning every welcome drink into an unforgettable Instagrammable moment.",
+      setup: "Signature Floral & Pastel Cart",
+      metricScore: "99% Coordinator Score",
+      volume: "4,800+ Coconuts Served",
+      highlight: "Digital monogram previews and custom floral coordination.",
+      quote: "They coordinate effortlessly with our decor team and bring a refreshing, luxurious touch to every event."
+    },
+    {
+      name: "Anyonya Wedding and Events",
+      type: "Traditional & Destination Weddings",
+      location: "Bangalore & Mysore",
+      summary: "Heritage-inspired tender coconut welcome counters for grand traditional and destination weddings.",
+      story: "For Anyonya Wedding and Events, Aura-coca crafts warm, inviting welcome stations featuring chilled Mandya tender coconuts engraved with couple initials, auspicious motifs, and wedding dates.",
       setup: "Regal Gold Trim Display & Easel",
       metricScore: "99% Quality Score",
-      volume: "12,000+ Coconuts Served",
-      highlight: "Ornate floral draping aligned to wedding theme colorways.",
-      quote: "They coordinate perfectly with our flower vendor. It feels like a natural extension of our luxury wedding planning."
-    },
-    {
-      name: "Taj West End",
-      type: "Heritage Wedding Venue",
-      location: "Race Course Road, Bangalore",
-      summary: "Eco-friendly, rustic welcome tables suited for historic garden banquets and lawns.",
-      story: "Set against the 150-year-old heritage trees of Taj West End, Aura-coca runs fully sustainable, zero-plastic drink stations. Coconuts are served chilled on natural wooden tables with bio-compostable straws and coconut leaf screens.",
-      setup: "Minimalist Rustic Wood Cart",
-      metricScore: "100% Green Rating",
-      volume: "6,000+ Coconuts Served",
-      highlight: "Zero waste policy: All shells bagged and recycled.",
-      quote: "Our clients love the sustainability commitment. The rustic carts are a perfect fit for our forest lawns."
-    },
-    {
-      name: "Shangri-La Hotel",
-      type: "Corporate Retreat Location",
-      location: "Palace Road, Bangalore",
-      summary: "Brand logo embossing and high-speed serving during corporate leadership summits.",
-      story: "Serving tech giants and leadership retreats at Shangri-La, Aura-coca laser-etches complex company logos with vector-level detail. Coconuts serve as refreshing, healthy brain food welcoming executive members.",
-      setup: "Sleek Teakwood Corporate Bar",
-      metricScore: "97% Client Score",
-      volume: "4,200+ Corporate Drinks",
-      highlight: "Fast-pass queue layout serving 200 delegates per 15 minutes.",
-      quote: "Excellent branding precision. Our corporate clients were amazed to see their logos etched cleanly on fresh fruit."
-    },
-    {
-      name: "3Production Weddings",
-      type: "Bespoke Event Planners",
-      location: "Pan-India Planners",
-      summary: "Close co-creative styling projects for destination and theme-focused luxury weddings.",
-      story: "Working with the designers at 3Production, we brainstorm unique cart placements, signboards, and couple hashtag fonts weeks in advance. We provide digital proof sheets of the monogram before laser engraving.",
-      setup: "Flexible custom styling",
-      metricScore: "99% Coordinator Score",
-      volume: "25+ Joint Weddings",
-      highlight: "Digital monogram previews and font matches.",
-      quote: "Having a partner that provides digital previews and respects typography is a dream. Highly recommended!"
-    },
-    {
-      name: "Adora Resorts & Planners",
-      type: "Outdoor Destination Venue",
-      location: "Bangalore Outskirts",
-      summary: "Warm, tropical refreshments setups at sprawling farmhouses and pool parties.",
-      story: "For hot afternoon pool party events, Aura-coca establishes high-speed chilled dispensers. Coconuts are pre-cooled and stamped with quirky captions like 'Stay Wild' or tropical leaf icons for fun photo props.",
-      setup: "Chilled Coconut Ice-Island Bar",
-      metricScore: "96% Engagement Score",
-      volume: "5,000+ Summer Drinks",
-      highlight: "Double-ice chilled staging. Stamped caption series.",
-      quote: "The guests loved taking pictures with the stamped quotes. It set the perfect tone for our pool parties."
+      volume: "7,500+ Coconuts Served",
+      highlight: "Traditional motif engraving and uniformed hospitality hosts.",
+      quote: "Guests of all ages love the fresh, hygienic, and personalized coconut experience. Truly a standout welcome drink."
     }
   ];
 

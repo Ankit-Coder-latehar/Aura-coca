@@ -24,19 +24,43 @@ export default function Home() {
 
   const heroSlides = [
     {
+      url: "/hero-auracoco-cart.webp",
+      tag: "Signature Cart",
+      title: "Aura Coco Events Cart",
+      description: "Our signature wooden coconut cart styled with fresh florals and custom-engraved Aura Coco coconuts."
+    },
+    {
+      url: "/hero-coconut-display.jpg",
+      tag: "Event Setup",
+      title: "Tropical Coconut Bar",
+      description: "Chilled, custom-engraved tender coconuts arranged for effortless guest service at outdoor celebrations."
+    },
+    {
+      url: "/hero-guest-coconut.jpg",
+      tag: "Personalized",
+      title: "Custom Name Engraving",
+      description: "Personalized tender coconuts laser-engraved with guest names for memorable celebrations."
+    },
+    {
+      url: "/hero-engraved-coconuts.jpg",
+      tag: "Engraved",
+      title: "Custom Wedding Coconuts",
+      description: "Fresh tender coconuts laser-engraved with couple illustrations and initials, styled with tropical florals."
+    },
+    {
       url: "/Screenshot 2026-07-07 154342.png",
       tag: "Engraved",
       title: "Custom Monograms",
       description: "Hygienic, chemical-free precision laser engraving with your custom wedding initials, logos or hashtags."
     },
     {
-      url: "/Screenshot 2026-07-07 154355.png",
+      url: "/photos-auro-beach-bar.webp",
       tag: "Tiki-Bar",
       title: "Exotic Counter Upgrade",
       description: "Transport your guests to a coastal paradise with bamboo backdrops, floral coordinates, and warm event styling."
     },
     {
-      url: "/Screenshot 2026-07-07 154424.png",
+      url: "/photos-reception-welcome.webp",
       tag: "Premium Stall",
       title: "Sustainable Coco Carts",
       description: "Eco-friendly serving setups decorated with fresh tropical leaves and handled by professional assistants."
@@ -747,7 +771,7 @@ export default function Home() {
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
-          <div className="h-96 lg:h-auto min-h-[350px] bg-cover bg-center" style={{ backgroundImage: `url('/Screenshot 2026-07-07 154355.png')` }}>
+          <div className="h-96 lg:h-auto min-h-[350px] bg-cover bg-center" style={{ backgroundImage: `url('/hero-auracoco-cart.webp')` }}>
             {/* Visual background */}
           </div>
         </div>
@@ -866,21 +890,21 @@ export default function Home() {
               {
                 title: "Why Custom Engraved Coconuts are the New Wedding Trend",
                 excerpt: "Discover how couples in Bangalore are opting for organic, eco-friendly welcome drinks instead of mocktails to wow their guests.",
-                image: "/Screenshot 2026-07-07 154452.png",
+                image: "/blog-hydrated-cart.webp",
                 date: "July 2, 2026",
                 readTime: "5 min read"
               },
               {
                 title: "The Ultimate Guide to Sustainable Luxury Events",
                 excerpt: "Learn how to reduce your event's carbon footprint with bamboo straws, plastic-free setups, and organic catering coordinates.",
-                image: "/Screenshot 2026-07-07 154536.png",
+                image: "/blog-coconut-shelf.webp",
                 date: "June 28, 2026",
                 readTime: "4 min read"
               },
               {
                 title: "How to Design Your Custom Wedding Monogram",
                 excerpt: "Tips and templates from our design team to create the perfect laser-engraved monogram stamp for your big celebration.",
-                image: "/Screenshot 2026-07-07 154555.png",
+                image: "/blog-auro-coco-cart.webp",
                 date: "June 15, 2026",
                 readTime: "6 min read"
               }

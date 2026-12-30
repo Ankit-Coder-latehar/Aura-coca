@@ -176,7 +176,7 @@ export default function About() {
           {/* About Image mockup column */}
           <div className="lg:col-span-5 flex justify-center animate-intro-img opacity-0">
             <div className="award-card-container w-full max-w-[400px]">
-              <div className="glass-card rounded-[2.5rem] p-4 flex flex-col relative overflow-hidden">
+              <div className="bg-white shadow-sm border border-slate-200/80 rounded-[2.5rem] p-4 flex flex-col relative overflow-hidden">
                 <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5]">
                   <div
                     className="absolute inset-0 bg-cover bg-center transition-transform duration-[2000ms] hover:scale-105"
@@ -187,7 +187,7 @@ export default function About() {
                   </div>
                   
                   {/* Overlay vision card */}
-                  <div className="absolute inset-x-6 bottom-6 bg-cream/90 backdrop-blur-md border border-white/10 rounded-[1.8rem] p-6 text-center shadow-lg">
+                  <div className="absolute inset-x-6 bottom-6 bg-cream/90 border border-white/10 rounded-[1.8rem] p-6 text-center shadow-lg">
                     <p className="font-serif text-sm italic text-gold leading-relaxed">
                       "Luxury is not about complexity; it is about pure, simple elements executed to absolute perfection."
                     </p>
@@ -208,7 +208,7 @@ export default function About() {
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mt-2">Our Journey</h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-[#050D0A]/30 border border-white/5 rounded-[3rem] p-8 md:p-16 relative backdrop-blur-md">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-slate-50 border border-slate-200/80 rounded-[3rem] p-8 md:p-16 relative">
             
             {/* Year selector columns */}
             <div className="lg:col-span-4 flex flex-row lg:flex-col justify-center gap-3 overflow-x-auto lg:overflow-x-visible pb-4 lg:pb-0 no-scrollbar">
@@ -218,8 +218,8 @@ export default function About() {
                   onClick={() => setActiveYear(year)}
                   className={`px-8 py-4 rounded-2xl flex items-center justify-between cursor-pointer transition-all duration-300 flex-shrink-0 lg:flex-shrink-1 ${
                     activeYear === year
-                      ? "bg-gold text-cream font-bold scale-102 shadow-lg"
-                      : "bg-white/5 border border-white/10 hover:border-gold/30 text-darkbrown/70"
+                      ? "bg-emerald-950 text-amber-400 font-bold scale-[1.02] shadow-lg"
+                      : "bg-white border border-slate-200 hover:border-emerald-600/40 text-slate-700 hover:text-slate-900 shadow-sm"
                   }`}
                 >
                   <span className="font-serif text-xl tracking-wider">{year}</span>
@@ -231,33 +231,33 @@ export default function About() {
             {/* Year milestone content display columns */}
             <div className="lg:col-span-8">
               <div className="award-card-container">
-                <div className="glass-card rounded-[1.4rem] p-8 md:p-12 min-h-[300px] flex flex-col justify-between milestone-card">
+                <div className="bg-white shadow-sm border border-slate-200/80 rounded-[1.4rem] p-8 md:p-12 min-h-[300px] flex flex-col justify-between milestone-card">
                   <div>
-                    <div className="flex flex-col md:flex-row md:items-center justify-between border-b border-white/10 pb-5 mb-6 gap-2">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between border-b border-slate-200 pb-5 mb-6 gap-2">
                       <div>
-                        <span className="text-[10px] uppercase text-brandgreen tracking-widest font-bold font-semibold block mb-1">
+                        <span className="text-[11px] uppercase text-emerald-700 tracking-widest font-bold block mb-1">
                           Milestone Year {activeYear}
                         </span>
-                        <h3 className="font-serif text-2xl md:text-3xl font-bold text-darkbrown">
+                        <h3 className="font-serif text-2xl md:text-3xl font-bold text-slate-900">
                           {milestones[activeYear].title}
                         </h3>
                       </div>
-                      <span className="bg-gold/15 border border-gold/25 text-gold text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider w-max">
+                      <span className="bg-amber-50 border border-amber-200 text-amber-800 text-xs px-3.5 py-1.5 rounded-full font-bold uppercase tracking-wider w-max">
                         {milestones[activeYear].highlight}
                       </span>
                     </div>
 
-                    <p className="text-darkbrown/85 leading-relaxed text-sm md:text-base mb-6">
+                    <p className="text-slate-600 leading-relaxed text-sm md:text-base mb-6">
                       {milestones[activeYear].desc}
                     </p>
                   </div>
 
-                  <div className="border-t border-white/5 pt-6 flex items-center justify-between">
+                  <div className="border-t border-slate-200 pt-6 flex items-center justify-between">
                     <div>
-                      <span className="text-[10px] uppercase text-darkbrown/40 block tracking-widest font-semibold">Volume Index</span>
-                      <p className="text-lg font-bold text-gold mt-0.5">{milestones[activeYear].stat}</p>
+                      <span className="text-[10px] uppercase text-slate-400 block tracking-widest font-semibold">Volume Index</span>
+                      <p className="text-lg font-bold text-emerald-800 mt-0.5">{milestones[activeYear].stat}</p>
                     </div>
-                    <Sparkles className="w-6 h-6 text-brandgreen opacity-40 animate-pulse" />
+                    <Sparkles className="w-6 h-6 text-emerald-600 opacity-60 animate-pulse" />
                   </div>
                 </div>
               </div>
@@ -268,26 +268,26 @@ export default function About() {
         {/* Artisanal Craftsmanship Step-by-Step */}
         <div className="mb-32">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="text-xs uppercase tracking-widest text-gold font-bold">Standard of Excellence</span>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mt-2">The Farm-to-Stall Process</h2>
+            <span className="text-xs uppercase tracking-widest text-emerald-700 font-bold">Standard of Excellence</span>
+            <h2 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mt-2">The Farm-to-Stall Process</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, idx) => (
               <div key={idx} className="award-card-container group">
-                <div className="glass-card rounded-[1.8rem] p-8 flex flex-col justify-between min-h-[300px]">
+                <div className="bg-white shadow-sm hover:shadow-md border border-slate-200/80 hover:border-emerald-500/40 rounded-[1.8rem] p-8 flex flex-col justify-between min-h-[300px] transition-all duration-300">
                   <div>
-                    <div className="bg-brandgreen/10 text-brandgreen w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:bg-gold/10 group-hover:text-gold transition-colors duration-300">
+                    <div className="bg-emerald-50 text-emerald-700 border border-emerald-200/70 w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:bg-emerald-950 group-hover:text-amber-400 group-hover:border-emerald-950 transition-colors duration-300">
                       {step.icon}
                     </div>
-                    <h3 className="font-serif text-xl font-bold text-darkbrown mb-3 group-hover:text-gold transition-colors duration-300">
+                    <h3 className="font-serif text-xl font-bold text-slate-900 mb-3 group-hover:text-emerald-800 transition-colors duration-300">
                       {step.title}
                     </h3>
-                    <p className="text-xs text-darkbrown/65 leading-relaxed">
+                    <p className="text-sm text-slate-600 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>
-                  <div className="w-8 h-1 bg-brandgreen/20 group-hover:bg-gold transition-colors duration-300 mt-6 rounded-full"></div>
+                  <div className="w-8 h-1 bg-emerald-200 group-hover:bg-amber-400 transition-colors duration-300 mt-6 rounded-full"></div>
                 </div>
               </div>
             ))}
@@ -295,39 +295,39 @@ export default function About() {
         </div>
 
         {/* Core Pillars / Commitments */}
-        <div className="bg-[#050D0A]/30 border border-white/5 rounded-[3rem] p-8 md:p-16 relative backdrop-blur-md mb-20 text-center">
+        <div className="bg-slate-50 border border-slate-200/80 rounded-[3rem] p-8 md:p-16 relative mb-20 text-center">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-darkbrown mb-3">Our Core Commitments</h2>
-            <p className="text-darkbrown/60">The foundation of our luxurious event refreshment services.</p>
+            <h2 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-3">Our Core Commitments</h2>
+            <p className="text-slate-600">The foundation of our luxurious event refreshment services.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center p-8 glass-card rounded-[2rem] border border-white/5 flex flex-col items-center">
-              <div className="bg-brandgreen/10 text-brandgreen w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-brandgreen/20">
+            <div className="text-center p-8 bg-white shadow-sm border border-slate-200/80 rounded-[2rem] flex flex-col items-center">
+              <div className="bg-emerald-50 text-emerald-700 w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-emerald-200">
                 <Award className="w-7 h-7" />
               </div>
-              <h3 className="font-serif text-2xl font-bold mb-3 text-gold">Pristine Hygiene</h3>
-              <p className="text-sm text-darkbrown/70 leading-relaxed max-w-xs">
+              <h3 className="font-serif text-2xl font-bold mb-3 text-slate-900">Pristine Hygiene</h3>
+              <p className="text-sm text-slate-600 leading-relaxed max-w-xs">
                 Every coconut is pre-trimmed, thoroughly cleaned, and handled exclusively by event hosts wearing sanitary gloves, caps, and masks.
               </p>
             </div>
 
-            <div className="text-center p-8 glass-card rounded-[2rem] border border-white/5 flex flex-col items-center">
-              <div className="bg-brandgreen/10 text-brandgreen w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-brandgreen/20">
+            <div className="text-center p-8 bg-white shadow-sm border border-slate-200/80 rounded-[2rem] flex flex-col items-center">
+              <div className="bg-emerald-50 text-emerald-700 w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-emerald-200">
                 <HeartHandshake className="w-7 h-7" />
               </div>
-              <h3 className="font-serif text-2xl font-bold mb-3 text-gold">100% Sustainable</h3>
-              <p className="text-sm text-darkbrown/70 leading-relaxed max-w-xs">
+              <h3 className="font-serif text-2xl font-bold mb-3 text-slate-900">100% Sustainable</h3>
+              <p className="text-sm text-slate-600 leading-relaxed max-w-xs">
                 Absolutely zero plastics. We serve refreshing welcome drinks with organic compostable bamboo straws, leaving a zero-waste event footprint.
               </p>
             </div>
 
-            <div className="text-center p-8 glass-card rounded-[2rem] border border-white/5 flex flex-col items-center">
-              <div className="bg-brandgreen/10 text-brandgreen w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-brandgreen/20">
+            <div className="text-center p-8 bg-white shadow-sm border border-slate-200/80 rounded-[2rem] flex flex-col items-center">
+              <div className="bg-emerald-50 text-emerald-700 w-16 h-16 rounded-full flex items-center justify-center mb-6 border border-emerald-200">
                 <ShieldAlert className="w-7 h-7" />
               </div>
-              <h3 className="font-serif text-2xl font-bold mb-3 text-gold">Food-Safe Laser</h3>
-              <p className="text-sm text-darkbrown/70 leading-relaxed max-w-xs">
+              <h3 className="font-serif text-2xl font-bold mb-3 text-slate-900">Food-Safe Laser</h3>
+              <p className="text-sm text-slate-600 leading-relaxed max-w-xs">
                 No chemical inks. Branding is laser-etched directly onto trimmed coco shells using precise thermal shading, keeping water completely safe.
               </p>
             </div>
